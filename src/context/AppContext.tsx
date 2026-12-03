@@ -45,8 +45,8 @@ export function AppProvider({ children }: { children: ReactNode }) {
   }, []);
   const refreshQueue = useCallback(async () => { const current = sessionRef.current; setQueue(current ? await getQueue(current.user.id) : []); setLastSync(await lastSyncTime()); }, []);
   const loadAuthConfig = useCallback(async () => {
-    try { const config = await api<AuthConfig>('/auth/config', { signal: AbortSignal.timeout(8000) }); setAuthConfig(config); await (await database()).put('meta', config, 'authConfig'); setOnline(true); }
-    catch { const saved = await (await database()).get('meta', 'authConfig') as AuthConfig | undefined; if (saved) setAuthConfig(saved); setOnline(false); }
+    try { const config = await api<AuthConfig>('/auth/config', { signal: AbortSignal.timeout(8000) }); if (!config || typeof config !== 'object' || !Array.isArray(config.supervisors)) throw new Error('Invalid config'); setAuthConfig(config); await (await database()).put('meta', config, 'authConfig'); setOnline(true); }
+    catch { const saved = await (await database()).get('meta', 'authConfig') as AuthConfig | undefined; if (saved && Array.isArray(saved.supervisors)) setAuthConfig(saved); setOnline(false); }
   }, []);
   const lock = useCallback(() => {
     const current = sessionRef.current; if (current) { setLockedUser(current.user); setLoginRole(current.user.role); }

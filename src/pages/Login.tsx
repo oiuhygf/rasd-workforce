@@ -13,7 +13,7 @@ export default function Login() {
   const setup = Boolean(authConfig?.setupRequired);
   const secureDevice = Boolean(window.isSecureContext && globalThis.crypto?.subtle);
   const supervisor = loginRole === 'supervisor' && !setup;
-  useEffect(() => { setPassword(''); setConfirmPassword(''); setError(''); setUsername(loginRole === 'admin' ? authConfig?.adminUsername || 'admin' : lockedUser?.role === 'supervisor' ? lockedUser.username : authConfig?.supervisors[0]?.username || ''); }, [loginRole, authConfig?.adminUsername, authConfig?.supervisors.length, lockedUser?.id]);
+  useEffect(() => { setPassword(''); setConfirmPassword(''); setError(''); setUsername(loginRole === 'admin' ? authConfig?.adminUsername || 'admin' : lockedUser?.role === 'supervisor' ? lockedUser.username : authConfig?.supervisors?.[0]?.username || ''); }, [loginRole, authConfig?.adminUsername, authConfig?.supervisors?.length, lockedUser?.id]);
   const submit = async (event: FormEvent) => {
     event.preventDefault(); setBusy(true); setError('');
     try {
@@ -21,7 +21,7 @@ export default function Login() {
       else { if (supervisor && !/^\d{4}$/.test(normalizePin(password))) throw new Error('أدخل رمز المشرف المكوّن من ٤ أرقام.'); await login(username, password); }
     } catch (error) { setError(errorMessage(error)); } finally { setBusy(false); }
   };
-  const profiles = authConfig?.supervisors || [];
+  const profiles = Array.isArray(authConfig?.supervisors) ? authConfig.supervisors : [];
   return <div className="login-page"><section className="login-story"><Brand logo={authConfig?.companyLogo} /><span className="login-kicker"><i />دخول خاص لكل مسؤول ومشرف</span><h1>كلّ ساعة محسوبة.<br />كلّ جهد <em>محفوظ.</em></h1><p>صلاحيات واضحة من الميدان إلى كشف الأجور. حساب المدير بكلمة مرور خاصة، ولكل مشرف رمز دخول مستقل.</p><div className="login-building-art"><div /><div /><div /><div /><div /><span><Check size={17} />بياناتك خلف باب آمن</span></div><div className="login-features"><span><CloudCheck size={18} />عمل ميداني دون اتصال</span><span><ShieldCheck size={18} />بيانات محلية مشفّرة</span><span><UsersRound size={18} />صلاحيات لكل دور</span></div><footer>رَصد — لفرق تعمل بثقة.</footer></section>
     <section className="login-form-section"><div className={`login-form-container ${setup ? 'setup-form-container' : ''}`}>
       {authConfig?.companyLogo ? <img className="login-company-logo" src={authConfig.companyLogo} alt="شعار الشركة" /> : <span className="login-lock">{setup ? <KeyRound size={25} /> : supervisor ? <HardHat size={25} /> : <LockKeyhole size={25} />}</span>}

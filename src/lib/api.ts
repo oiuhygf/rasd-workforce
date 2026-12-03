@@ -5,6 +5,10 @@ export class ApiError extends Error {
 }
 export async function api<T>(path: string, options: RequestInit = {}): Promise<T> {
   const response = await fetch(`/api${path}`, { ...options, credentials: 'same-origin', headers: { 'Content-Type': 'application/json', ...options.headers } });
+  const contentType = response.headers.get('content-type') || '';
+  if (!contentType.includes('application/json')) {
+    throw new ApiError('تعذّر الاتصال بخادم الـ API. تأكد من تشغيل الخادم وربطه بالموقع.', response.status || 502);
+  }
   const data = await response.json().catch(() => ({}));
   if (!response.ok) throw new ApiError(data.error || 'تعذّر تنفيذ الطلب. يرجى المحاولة مجدداً.', response.status, data.code);
   return data as T;
