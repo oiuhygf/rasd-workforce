@@ -1,0 +1,8 @@
+{
+  "name": "lodash.isnil",
+  "version": "4.0.0",
+  "license": "MIT",
+  "files": [
+    "third-party-licenses/lodash.isnil@4.0.0/LICENSE"
+  ]
+}

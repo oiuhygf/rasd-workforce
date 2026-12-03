@@ -1,0 +1,8 @@
+{
+  "name": "@babel/helper-plugin-utils",
+  "version": "7.29.7",
+  "license": "MIT",
+  "files": [
+    "third-party-licenses/@babel_helper-plugin-utils@7.29.7/LICENSE"
+  ]
+}

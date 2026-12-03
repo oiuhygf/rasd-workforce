@@ -1,0 +1,8 @@
+{
+  "name": "escalade",
+  "version": "3.2.0",
+  "license": "MIT",
+  "files": [
+    "third-party-licenses/escalade@3.2.0/license"
+  ]
+}

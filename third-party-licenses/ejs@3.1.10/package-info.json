@@ -1,0 +1,8 @@
+{
+  "name": "ejs",
+  "version": "3.1.10",
+  "license": "Apache-2.0",
+  "files": [
+    "third-party-licenses/ejs@3.1.10/LICENSE"
+  ]
+}

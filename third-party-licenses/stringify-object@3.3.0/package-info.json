@@ -1,0 +1,8 @@
+{
+  "name": "stringify-object",
+  "version": "3.3.0",
+  "license": "BSD-2-Clause",
+  "files": [
+    "third-party-licenses/stringify-object@3.3.0/LICENSE"
+  ]
+}

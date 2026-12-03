@@ -1,0 +1,8 @@
+{
+  "name": "tmp",
+  "version": "0.2.7",
+  "license": "MIT",
+  "files": [
+    "third-party-licenses/tmp@0.2.7/LICENSE"
+  ]
+}

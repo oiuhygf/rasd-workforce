@@ -1,0 +1,8 @@
+{
+  "name": "d3-ease",
+  "version": "3.0.2",
+  "license": "BSD-3-Clause",
+  "files": [
+    "third-party-licenses/d3-ease@3.0.2/LICENSE"
+  ]
+}

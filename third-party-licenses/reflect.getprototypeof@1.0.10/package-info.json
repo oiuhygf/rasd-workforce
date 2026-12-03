@@ -1,0 +1,8 @@
+{
+  "name": "reflect.getprototypeof",
+  "version": "1.0.10",
+  "license": "MIT",
+  "files": [
+    "third-party-licenses/reflect.getprototypeof@1.0.10/LICENSE"
+  ]
+}

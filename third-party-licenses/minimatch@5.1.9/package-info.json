@@ -1,0 +1,8 @@
+{
+  "name": "minimatch",
+  "version": "5.1.9",
+  "license": "ISC",
+  "files": [
+    "third-party-licenses/minimatch@5.1.9/LICENSE"
+  ]
+}

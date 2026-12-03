@@ -1,0 +1,8 @@
+{
+  "name": "graceful-fs",
+  "version": "4.2.12",
+  "license": "BlueOak-1.0.0",
+  "files": [
+    "third-party-licenses/graceful-fs@4.2.12/LICENSE.md"
+  ]
+}

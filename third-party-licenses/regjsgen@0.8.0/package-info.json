@@ -1,0 +1,8 @@
+{
+  "name": "regjsgen",
+  "version": "0.8.0",
+  "license": "MIT",
+  "files": [
+    "third-party-licenses/regjsgen@0.8.0/LICENSE-MIT.txt"
+  ]
+}

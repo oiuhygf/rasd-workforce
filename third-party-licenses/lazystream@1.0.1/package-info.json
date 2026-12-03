@@ -1,0 +1,8 @@
+{
+  "name": "lazystream",
+  "version": "1.0.1",
+  "license": "MIT",
+  "files": [
+    "third-party-licenses/lazystream@1.0.1/LICENSE"
+  ]
+}

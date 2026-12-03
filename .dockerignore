@@ -1,0 +1,16 @@
+node_modules
+dist
+data
+uploads
+.e2e
+.release-check
+deliverables
+.env
+.env.*
+!.env.example
+.git
+test-results
+playwright-report
+*.log
+*.tsbuildinfo
+.DS_Store

@@ -1,0 +1,8 @@
+{
+  "name": "babel-plugin-polyfill-corejs3",
+  "version": "0.14.2",
+  "license": "MIT",
+  "files": [
+    "third-party-licenses/babel-plugin-polyfill-corejs3@0.14.2/LICENSE"
+  ]
+}

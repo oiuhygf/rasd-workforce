@@ -1,0 +1,8 @@
+{
+  "name": "@babel/plugin-transform-duplicate-keys",
+  "version": "7.29.15",
+  "license": "MIT",
+  "files": [
+    "third-party-licenses/@babel_plugin-transform-duplicate-keys@7.29.15/LICENSE"
+  ]
+}

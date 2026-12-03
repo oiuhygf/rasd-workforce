@@ -1,0 +1,8 @@
+{
+  "name": "scheduler",
+  "version": "0.28.0",
+  "license": "MIT",
+  "files": [
+    "third-party-licenses/scheduler@0.28.0/LICENSE"
+  ]
+}

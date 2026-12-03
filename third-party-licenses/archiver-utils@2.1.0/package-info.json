@@ -1,0 +1,8 @@
+{
+  "name": "archiver-utils",
+  "version": "2.1.0",
+  "license": "MIT",
+  "files": [
+    "third-party-licenses/archiver-utils@2.1.0/LICENSE"
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "name": "traverse",
+  "version": "0.3.10",
+  "license": "MIT",
+  "files": [
+    "third-party-licenses/traverse@0.3.10/LICENSE"
+  ]
+}

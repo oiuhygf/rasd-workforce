@@ -1,0 +1,8 @@
+{
+  "name": "minimatch",
+  "version": "11.0.10",
+  "license": "BlueOak-1.0.0",
+  "files": [
+    "third-party-licenses/minimatch@11.0.10/LICENSE.md"
+  ]
+}

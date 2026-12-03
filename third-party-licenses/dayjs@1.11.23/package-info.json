@@ -1,0 +1,8 @@
+{
+  "name": "dayjs",
+  "version": "1.11.23",
+  "license": "MIT",
+  "files": [
+    "third-party-licenses/dayjs@1.11.23/LICENSE"
+  ]
+}

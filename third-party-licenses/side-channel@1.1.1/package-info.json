@@ -1,0 +1,8 @@
+{
+  "name": "side-channel",
+  "version": "1.1.1",
+  "license": "MIT",
+  "files": [
+    "third-party-licenses/side-channel@1.1.1/LICENSE"
+  ]
+}

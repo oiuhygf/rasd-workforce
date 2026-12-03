@@ -1,0 +1,8 @@
+{
+  "name": "workbox-range-requests",
+  "version": "7.4.1",
+  "license": "MIT",
+  "files": [
+    "third-party-licenses/workbox-range-requests@7.4.1/LICENSE"
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "name": "unicode-canonical-property-names-ecmascript",
+  "version": "2.0.1",
+  "license": "MIT",
+  "files": [
+    "third-party-licenses/unicode-canonical-property-names-ecmascript@2.0.1/LICENSE-MIT.txt"
+  ]
+}

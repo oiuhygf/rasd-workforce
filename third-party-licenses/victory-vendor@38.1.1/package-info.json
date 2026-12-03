@@ -1,0 +1,8 @@
+{
+  "name": "victory-vendor",
+  "version": "38.1.1",
+  "license": "MIT AND ISC AND BSD-3-Clause",
+  "files": [
+    "third-party-licenses/victory-vendor@38.1.1/LICENSE.txt"
+  ]
+}

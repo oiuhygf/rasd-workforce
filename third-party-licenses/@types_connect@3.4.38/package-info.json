@@ -1,0 +1,8 @@
+{
+  "name": "@types/connect",
+  "version": "3.4.38",
+  "license": "MIT",
+  "files": [
+    "third-party-licenses/@types_connect@3.4.38/LICENSE"
+  ]
+}

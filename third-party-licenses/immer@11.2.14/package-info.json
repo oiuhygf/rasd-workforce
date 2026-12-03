@@ -1,0 +1,8 @@
+{
+  "name": "immer",
+  "version": "11.2.14",
+  "license": "MIT",
+  "files": [
+    "third-party-licenses/immer@11.2.14/LICENSE"
+  ]
+}

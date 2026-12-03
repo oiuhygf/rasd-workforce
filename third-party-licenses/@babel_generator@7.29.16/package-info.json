@@ -1,0 +1,8 @@
+{
+  "name": "@babel/generator",
+  "version": "7.29.16",
+  "license": "MIT",
+  "files": [
+    "third-party-licenses/@babel_generator@7.29.16/LICENSE"
+  ]
+}

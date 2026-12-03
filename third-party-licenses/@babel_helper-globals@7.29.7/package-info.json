@@ -1,0 +1,8 @@
+{
+  "name": "@babel/helper-globals",
+  "version": "7.29.7",
+  "license": "MIT",
+  "files": [
+    "third-party-licenses/@babel_helper-globals@7.29.7/LICENSE"
+  ]
+}

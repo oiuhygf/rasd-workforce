@@ -1,0 +1,8 @@
+{
+  "name": "path-to-regexp",
+  "version": "8.4.2",
+  "license": "MIT",
+  "files": [
+    "third-party-licenses/path-to-regexp@8.4.2/LICENSE"
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "name": "typed-array-length",
+  "version": "1.0.8",
+  "license": "MIT",
+  "files": [
+    "third-party-licenses/typed-array-length@1.0.8/LICENSE"
+  ]
+}

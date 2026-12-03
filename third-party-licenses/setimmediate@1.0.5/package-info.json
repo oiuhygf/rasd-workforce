@@ -1,0 +1,8 @@
+{
+  "name": "setimmediate",
+  "version": "1.0.5",
+  "license": "MIT",
+  "files": [
+    "third-party-licenses/setimmediate@1.0.5/LICENSE.txt"
+  ]
+}

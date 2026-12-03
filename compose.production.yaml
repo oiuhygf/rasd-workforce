@@ -1,0 +1,25 @@
+name: rasd-production
+services:
+  rasd:
+    build:
+      context: .
+      dockerfile: Dockerfile
+      args:
+        RASD_EDITION: production-empty
+    init: true
+    ports:
+      - "127.0.0.1:${RASD_PORT:-3000}:3000"
+    environment:
+      NODE_ENV: production
+      DEMO_MODE: "false"
+      HOST: 0.0.0.0
+      PORT: "3000"
+      DATABASE_PATH: /app/data/production.sqlite
+      TZ: Asia/Baghdad
+      RASD_LOCAL_HTTP: "false"
+    volumes:
+      - rasd_production_data:/app/data
+    restart: unless-stopped
+    stop_grace_period: 30s
+volumes:
+  rasd_production_data:

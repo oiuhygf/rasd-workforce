@@ -1,0 +1,8 @@
+{
+  "name": "@apideck/better-ajv-errors",
+  "version": "0.3.7",
+  "license": "MIT",
+  "files": [
+    "third-party-licenses/@apideck_better-ajv-errors@0.3.7/LICENSE"
+  ]
+}

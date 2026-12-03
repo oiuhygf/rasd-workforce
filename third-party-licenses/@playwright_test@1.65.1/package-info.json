@@ -1,0 +1,9 @@
+{
+  "name": "@playwright/test",
+  "version": "1.65.1",
+  "license": "Apache-2.0",
+  "files": [
+    "third-party-licenses/@playwright_test@1.65.1/LICENSE",
+    "third-party-licenses/@playwright_test@1.65.1/NOTICE"
+  ]
+}

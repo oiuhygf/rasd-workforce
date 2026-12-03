@@ -1,0 +1,8 @@
+{
+  "name": "@babel/plugin-transform-private-property-in-object",
+  "version": "7.29.16",
+  "license": "MIT",
+  "files": [
+    "third-party-licenses/@babel_plugin-transform-private-property-in-object@7.29.16/LICENSE"
+  ]
+}

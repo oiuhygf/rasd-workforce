@@ -1,0 +1,8 @@
+{
+  "name": "balanced-match",
+  "version": "4.0.4",
+  "license": "MIT",
+  "files": [
+    "third-party-licenses/balanced-match@4.0.4/LICENSE.md"
+  ]
+}

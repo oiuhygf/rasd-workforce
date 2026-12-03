@@ -1,0 +1,8 @@
+{
+  "name": "reselect",
+  "version": "5.2.0",
+  "license": "MIT",
+  "files": [
+    "third-party-licenses/reselect@5.2.0/LICENSE"
+  ]
+}

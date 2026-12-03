@@ -1,0 +1,8 @@
+{
+  "name": "@types/resolve",
+  "version": "1.20.2",
+  "license": "MIT",
+  "files": [
+    "third-party-licenses/@types_resolve@1.20.2/LICENSE"
+  ]
+}

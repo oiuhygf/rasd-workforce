@@ -1,0 +1,8 @@
+{
+  "name": "picomatch",
+  "version": "4.0.7",
+  "license": "MIT",
+  "files": [
+    "third-party-licenses/picomatch@4.0.7/LICENSE"
+  ]
+}

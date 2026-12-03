@@ -1,0 +1,8 @@
+{
+  "name": "serialize-javascript",
+  "version": "7.1.4",
+  "license": "BSD-3-Clause",
+  "files": [
+    "third-party-licenses/serialize-javascript@7.1.4/LICENSE"
+  ]
+}

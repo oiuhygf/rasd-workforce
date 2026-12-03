@@ -1,0 +1,8 @@
+{
+  "name": "react-dom",
+  "version": "19.3.1",
+  "license": "MIT",
+  "files": [
+    "third-party-licenses/react-dom@19.3.1/LICENSE"
+  ]
+}

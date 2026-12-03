@@ -1,0 +1,8 @@
+{
+  "name": "fs-constants",
+  "version": "1.0.0",
+  "license": "MIT",
+  "files": [
+    "third-party-licenses/fs-constants@1.0.0/LICENSE"
+  ]
+}

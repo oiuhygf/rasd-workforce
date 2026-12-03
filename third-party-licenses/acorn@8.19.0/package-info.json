@@ -1,0 +1,8 @@
+{
+  "name": "acorn",
+  "version": "8.19.0",
+  "license": "MIT",
+  "files": [
+    "third-party-licenses/acorn@8.19.0/LICENSE"
+  ]
+}

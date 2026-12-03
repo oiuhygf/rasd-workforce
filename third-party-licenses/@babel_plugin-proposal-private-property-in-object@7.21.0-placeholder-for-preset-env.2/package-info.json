@@ -1,0 +1,8 @@
+{
+  "name": "@babel/plugin-proposal-private-property-in-object",
+  "version": "7.21.0-placeholder-for-preset-env.2",
+  "license": "MIT",
+  "files": [
+    "third-party-licenses/@babel_plugin-proposal-private-property-in-object@7.21.0-placeholder-for-preset-env.2/LICENSE"
+  ]
+}

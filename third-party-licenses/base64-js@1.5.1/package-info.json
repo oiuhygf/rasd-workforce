@@ -1,0 +1,8 @@
+{
+  "name": "base64-js",
+  "version": "1.5.1",
+  "license": "MIT",
+  "files": [
+    "third-party-licenses/base64-js@1.5.1/LICENSE"
+  ]
+}

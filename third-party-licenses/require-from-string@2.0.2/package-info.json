@@ -1,0 +1,8 @@
+{
+  "name": "require-from-string",
+  "version": "2.0.2",
+  "license": "MIT",
+  "files": [
+    "third-party-licenses/require-from-string@2.0.2/license"
+  ]
+}

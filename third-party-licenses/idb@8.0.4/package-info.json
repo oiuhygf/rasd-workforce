@@ -1,0 +1,8 @@
+{
+  "name": "idb",
+  "version": "8.0.4",
+  "license": "ISC",
+  "files": [
+    "third-party-licenses/idb@8.0.4/LICENSE"
+  ]
+}

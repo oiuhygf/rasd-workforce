@@ -1,0 +1,8 @@
+{
+  "name": "etag",
+  "version": "1.8.1",
+  "license": "MIT",
+  "files": [
+    "third-party-licenses/etag@1.8.1/LICENSE"
+  ]
+}

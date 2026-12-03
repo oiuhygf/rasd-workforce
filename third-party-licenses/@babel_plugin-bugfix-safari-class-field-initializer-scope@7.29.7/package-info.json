@@ -1,0 +1,8 @@
+{
+  "name": "@babel/plugin-bugfix-safari-class-field-initializer-scope",
+  "version": "7.29.7",
+  "license": "MIT",
+  "files": [
+    "third-party-licenses/@babel_plugin-bugfix-safari-class-field-initializer-scope@7.29.7/LICENSE"
+  ]
+}

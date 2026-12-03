@@ -1,0 +1,8 @@
+{
+  "name": "raw-body",
+  "version": "3.0.2",
+  "license": "MIT",
+  "files": [
+    "third-party-licenses/raw-body@3.0.2/LICENSE"
+  ]
+}

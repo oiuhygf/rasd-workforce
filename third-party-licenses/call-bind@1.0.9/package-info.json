@@ -1,0 +1,8 @@
+{
+  "name": "call-bind",
+  "version": "1.0.9",
+  "license": "MIT",
+  "files": [
+    "third-party-licenses/call-bind@1.0.9/LICENSE"
+  ]
+}

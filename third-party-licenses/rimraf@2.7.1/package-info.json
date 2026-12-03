@@ -1,0 +1,8 @@
+{
+  "name": "rimraf",
+  "version": "2.7.1",
+  "license": "ISC",
+  "files": [
+    "third-party-licenses/rimraf@2.7.1/LICENSE"
+  ]
+}

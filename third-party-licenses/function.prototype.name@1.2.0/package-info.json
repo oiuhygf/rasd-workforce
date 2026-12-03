@@ -1,0 +1,8 @@
+{
+  "name": "function.prototype.name",
+  "version": "1.2.0",
+  "license": "MIT",
+  "files": [
+    "third-party-licenses/function.prototype.name@1.2.0/LICENSE"
+  ]
+}

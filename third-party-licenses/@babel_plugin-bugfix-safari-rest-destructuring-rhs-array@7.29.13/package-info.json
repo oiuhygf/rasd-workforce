@@ -1,0 +1,8 @@
+{
+  "name": "@babel/plugin-bugfix-safari-rest-destructuring-rhs-array",
+  "version": "7.29.13",
+  "license": "MIT",
+  "files": [
+    "third-party-licenses/@babel_plugin-bugfix-safari-rest-destructuring-rhs-array@7.29.13/LICENSE"
+  ]
+}

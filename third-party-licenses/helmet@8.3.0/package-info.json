@@ -1,0 +1,8 @@
+{
+  "name": "helmet",
+  "version": "8.3.0",
+  "license": "MIT",
+  "files": [
+    "third-party-licenses/helmet@8.3.0/LICENSE"
+  ]
+}

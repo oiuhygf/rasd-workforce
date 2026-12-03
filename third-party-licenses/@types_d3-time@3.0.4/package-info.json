@@ -1,0 +1,8 @@
+{
+  "name": "@types/d3-time",
+  "version": "3.0.4",
+  "license": "MIT",
+  "files": [
+    "third-party-licenses/@types_d3-time@3.0.4/LICENSE"
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "name": "@babel/plugin-transform-explicit-resource-management",
+  "version": "7.29.15",
+  "license": "MIT",
+  "files": [
+    "third-party-licenses/@babel_plugin-transform-explicit-resource-management@7.29.15/LICENSE"
+  ]
+}

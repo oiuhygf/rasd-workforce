@@ -1,0 +1,8 @@
+{
+  "name": "d3-interpolate",
+  "version": "3.0.2",
+  "license": "ISC",
+  "files": [
+    "third-party-licenses/d3-interpolate@3.0.2/LICENSE"
+  ]
+}

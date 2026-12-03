@@ -1,0 +1,8 @@
+{
+  "name": "@babel/helper-wrap-function",
+  "version": "7.29.15",
+  "license": "MIT",
+  "files": [
+    "third-party-licenses/@babel_helper-wrap-function@7.29.15/LICENSE"
+  ]
+}

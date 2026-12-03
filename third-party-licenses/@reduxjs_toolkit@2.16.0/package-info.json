@@ -1,0 +1,8 @@
+{
+  "name": "@reduxjs/toolkit",
+  "version": "2.16.0",
+  "license": "MIT",
+  "files": [
+    "third-party-licenses/@reduxjs_toolkit@2.16.0/LICENSE"
+  ]
+}

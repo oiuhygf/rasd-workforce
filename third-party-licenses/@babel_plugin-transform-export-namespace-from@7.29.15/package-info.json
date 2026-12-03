@@ -1,0 +1,8 @@
+{
+  "name": "@babel/plugin-transform-export-namespace-from",
+  "version": "7.29.15",
+  "license": "MIT",
+  "files": [
+    "third-party-licenses/@babel_plugin-transform-export-namespace-from@7.29.15/LICENSE"
+  ]
+}

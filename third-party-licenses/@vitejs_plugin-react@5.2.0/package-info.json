@@ -1,0 +1,8 @@
+{
+  "name": "@vitejs/plugin-react",
+  "version": "5.2.0",
+  "license": "MIT",
+  "files": [
+    "third-party-licenses/@vitejs_plugin-react@5.2.0/LICENSE"
+  ]
+}

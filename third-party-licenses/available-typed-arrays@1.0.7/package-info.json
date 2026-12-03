@@ -1,0 +1,8 @@
+{
+  "name": "available-typed-arrays",
+  "version": "1.0.7",
+  "license": "MIT",
+  "files": [
+    "third-party-licenses/available-typed-arrays@1.0.7/LICENSE"
+  ]
+}

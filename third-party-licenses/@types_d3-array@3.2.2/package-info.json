@@ -1,0 +1,8 @@
+{
+  "name": "@types/d3-array",
+  "version": "3.2.2",
+  "license": "MIT",
+  "files": [
+    "third-party-licenses/@types_d3-array@3.2.2/LICENSE"
+  ]
+}

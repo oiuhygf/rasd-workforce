@@ -1,0 +1,8 @@
+{
+  "name": "workbox-recipes",
+  "version": "7.4.1",
+  "license": "MIT",
+  "files": [
+    "third-party-licenses/workbox-recipes@7.4.1/LICENSE"
+  ]
+}

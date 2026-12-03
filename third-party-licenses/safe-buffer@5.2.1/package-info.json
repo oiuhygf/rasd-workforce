@@ -1,0 +1,8 @@
+{
+  "name": "safe-buffer",
+  "version": "5.2.1",
+  "license": "MIT",
+  "files": [
+    "third-party-licenses/safe-buffer@5.2.1/LICENSE"
+  ]
+}

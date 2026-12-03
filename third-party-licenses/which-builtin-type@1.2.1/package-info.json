@@ -1,0 +1,8 @@
+{
+  "name": "which-builtin-type",
+  "version": "1.2.1",
+  "license": "MIT",
+  "files": [
+    "third-party-licenses/which-builtin-type@1.2.1/LICENSE"
+  ]
+}

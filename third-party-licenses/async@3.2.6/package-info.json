@@ -1,0 +1,8 @@
+{
+  "name": "async",
+  "version": "3.2.6",
+  "license": "MIT",
+  "files": [
+    "third-party-licenses/async@3.2.6/LICENSE"
+  ]
+}

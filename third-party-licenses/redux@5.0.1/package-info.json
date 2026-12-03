@@ -1,0 +1,8 @@
+{
+  "name": "redux",
+  "version": "5.0.1",
+  "license": "MIT",
+  "files": [
+    "third-party-licenses/redux@5.0.1/LICENSE.md"
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "name": "typescript",
+  "version": "5.9.3",
+  "license": "Apache-2.0",
+  "files": [
+    "third-party-licenses/typescript@5.9.3/LICENSE.txt"
+  ]
+}

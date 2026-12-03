@@ -1,0 +1,9 @@
+{
+  "name": "es-toolkit",
+  "version": "1.53.2",
+  "license": "MIT",
+  "files": [
+    "third-party-licenses/es-toolkit@1.53.2/LICENSE",
+    "third-party-licenses/es-toolkit@1.53.2/NOTICE"
+  ]
+}

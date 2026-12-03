@@ -1,0 +1,8 @@
+{
+  "name": "arraybuffer.prototype.slice",
+  "version": "1.0.4",
+  "license": "MIT",
+  "files": [
+    "third-party-licenses/arraybuffer.prototype.slice@1.0.4/LICENSE"
+  ]
+}

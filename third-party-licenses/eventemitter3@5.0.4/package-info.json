@@ -1,0 +1,8 @@
+{
+  "name": "eventemitter3",
+  "version": "5.0.4",
+  "license": "MIT",
+  "files": [
+    "third-party-licenses/eventemitter3@5.0.4/LICENSE"
+  ]
+}

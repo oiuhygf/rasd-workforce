@@ -1,0 +1,8 @@
+{
+  "name": "d3-array",
+  "version": "3.2.5",
+  "license": "ISC",
+  "files": [
+    "third-party-licenses/d3-array@3.2.5/LICENSE"
+  ]
+}

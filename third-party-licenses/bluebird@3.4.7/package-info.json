@@ -1,0 +1,8 @@
+{
+  "name": "bluebird",
+  "version": "3.4.7",
+  "license": "MIT",
+  "files": [
+    "third-party-licenses/bluebird@3.4.7/LICENSE"
+  ]
+}

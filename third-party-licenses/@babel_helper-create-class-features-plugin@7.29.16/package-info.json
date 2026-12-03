@@ -1,0 +1,8 @@
+{
+  "name": "@babel/helper-create-class-features-plugin",
+  "version": "7.29.16",
+  "license": "MIT",
+  "files": [
+    "third-party-licenses/@babel_helper-create-class-features-plugin@7.29.16/LICENSE"
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "name": "isarray",
+  "version": "1.0.0",
+  "license": "MIT",
+  "files": [
+    "third-party-licenses/isarray@1.0.0/README.md"
+  ]
+}

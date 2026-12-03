@@ -1,0 +1,8 @@
+{
+  "name": "@types/serve-static",
+  "version": "2.2.0",
+  "license": "MIT",
+  "files": [
+    "third-party-licenses/@types_serve-static@2.2.0/LICENSE"
+  ]
+}

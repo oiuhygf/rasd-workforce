@@ -1,0 +1,8 @@
+{
+  "name": "string.prototype.matchall",
+  "version": "4.1.0",
+  "license": "MIT",
+  "files": [
+    "third-party-licenses/string.prototype.matchall@4.1.0/LICENSE"
+  ]
+}

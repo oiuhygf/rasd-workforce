@@ -1,0 +1,8 @@
+{
+  "name": "redux-thunk",
+  "version": "3.1.0",
+  "license": "MIT",
+  "files": [
+    "third-party-licenses/redux-thunk@3.1.0/LICENSE.md"
+  ]
+}

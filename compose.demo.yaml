@@ -1,0 +1,25 @@
+name: rasd-demo
+services:
+  rasd:
+    build:
+      context: .
+      dockerfile: Dockerfile
+      args:
+        RASD_EDITION: demo
+    init: true
+    ports:
+      - "127.0.0.1:${RASD_DEMO_PORT:-3000}:3000"
+    environment:
+      NODE_ENV: production
+      DEMO_MODE: "true"
+      DATABASE_PATH: /app/data/demo.sqlite
+      PORT: "3000"
+      TZ: Asia/Baghdad
+      ADMIN_USERNAME: admin
+      ADMIN_NAME: عمر الكرخي
+      COMPANY_NAME: شركة البُنيان للمقاولات
+    volumes:
+      - rasd_demo_data:/app/data
+    restart: "no"
+volumes:
+  rasd_demo_data:

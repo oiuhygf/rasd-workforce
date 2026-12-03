@@ -1,0 +1,8 @@
+{
+  "name": "@babel/helper-create-regexp-features-plugin",
+  "version": "7.29.14",
+  "license": "MIT",
+  "files": [
+    "third-party-licenses/@babel_helper-create-regexp-features-plugin@7.29.14/LICENSE"
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "name": "object-inspect",
+  "version": "1.14.0",
+  "license": "MIT",
+  "files": [
+    "third-party-licenses/object-inspect@1.14.0/LICENSE"
+  ]
+}

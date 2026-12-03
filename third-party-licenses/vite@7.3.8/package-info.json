@@ -1,0 +1,8 @@
+{
+  "name": "vite",
+  "version": "7.3.8",
+  "license": "MIT",
+  "files": [
+    "third-party-licenses/vite@7.3.8/LICENSE.md"
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "name": "is-boolean-object",
+  "version": "1.2.2",
+  "license": "MIT",
+  "files": [
+    "third-party-licenses/is-boolean-object@1.2.2/LICENSE"
+  ]
+}

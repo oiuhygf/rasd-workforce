@@ -1,0 +1,8 @@
+{
+  "name": "zip-stream",
+  "version": "4.1.1",
+  "license": "MIT",
+  "files": [
+    "third-party-licenses/zip-stream@4.1.1/LICENSE"
+  ]
+}

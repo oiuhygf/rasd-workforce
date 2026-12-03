@@ -1,0 +1,8 @@
+{
+  "name": "regexp.prototype.flags",
+  "version": "1.5.4",
+  "license": "MIT",
+  "files": [
+    "third-party-licenses/regexp.prototype.flags@1.5.4/LICENSE"
+  ]
+}

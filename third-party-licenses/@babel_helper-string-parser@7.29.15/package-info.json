@@ -1,0 +1,8 @@
+{
+  "name": "@babel/helper-string-parser",
+  "version": "7.29.15",
+  "license": "MIT",
+  "files": [
+    "third-party-licenses/@babel_helper-string-parser@7.29.15/LICENSE"
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "name": "@babel/plugin-transform-destructuring",
+  "version": "7.29.13",
+  "license": "MIT",
+  "files": [
+    "third-party-licenses/@babel_plugin-transform-destructuring@7.29.13/LICENSE"
+  ]
+}

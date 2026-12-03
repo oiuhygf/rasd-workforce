@@ -1,0 +1,8 @@
+{
+  "name": "brace-expansion",
+  "version": "5.1.2",
+  "license": "MIT",
+  "files": [
+    "third-party-licenses/brace-expansion@5.1.2/LICENSE"
+  ]
+}

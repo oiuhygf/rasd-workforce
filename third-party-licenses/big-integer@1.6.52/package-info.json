@@ -1,0 +1,8 @@
+{
+  "name": "big-integer",
+  "version": "1.6.52",
+  "license": "Unlicense",
+  "files": [
+    "third-party-licenses/big-integer@1.6.52/LICENSE"
+  ]
+}

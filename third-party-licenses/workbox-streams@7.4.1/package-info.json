@@ -1,0 +1,8 @@
+{
+  "name": "workbox-streams",
+  "version": "7.4.1",
+  "license": "MIT",
+  "files": [
+    "third-party-licenses/workbox-streams@7.4.1/LICENSE"
+  ]
+}

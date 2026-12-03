@@ -1,0 +1,8 @@
+{
+  "name": "magic-string",
+  "version": "0.30.21",
+  "license": "MIT",
+  "files": [
+    "third-party-licenses/magic-string@0.30.21/LICENSE"
+  ]
+}

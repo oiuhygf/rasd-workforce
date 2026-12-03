@@ -1,0 +1,8 @@
+{
+  "name": "iconv-lite",
+  "version": "0.7.3",
+  "license": "MIT",
+  "files": [
+    "third-party-licenses/iconv-lite@0.7.3/LICENSE"
+  ]
+}

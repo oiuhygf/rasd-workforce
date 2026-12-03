@@ -1,0 +1,8 @@
+{
+  "name": "router",
+  "version": "2.3.0",
+  "license": "MIT",
+  "files": [
+    "third-party-licenses/router@2.3.0/LICENSE"
+  ]
+}

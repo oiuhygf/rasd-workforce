@@ -1,0 +1,8 @@
+{
+  "name": "once",
+  "version": "1.4.0",
+  "license": "ISC",
+  "files": [
+    "third-party-licenses/once@1.4.0/LICENSE"
+  ]
+}

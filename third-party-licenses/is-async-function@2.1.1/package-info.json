@@ -1,0 +1,8 @@
+{
+  "name": "is-async-function",
+  "version": "2.1.1",
+  "license": "MIT",
+  "files": [
+    "third-party-licenses/is-async-function@2.1.1/LICENSE"
+  ]
+}

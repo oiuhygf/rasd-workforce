@@ -1,0 +1,8 @@
+{
+  "name": "internmap",
+  "version": "2.0.3",
+  "license": "ISC",
+  "files": [
+    "third-party-licenses/internmap@2.0.3/LICENSE"
+  ]
+}

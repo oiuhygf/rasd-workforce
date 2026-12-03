@@ -1,0 +1,8 @@
+{
+  "name": "electron-to-chromium",
+  "version": "1.5.496",
+  "license": "ISC",
+  "files": [
+    "third-party-licenses/electron-to-chromium@1.5.496/LICENSE"
+  ]
+}

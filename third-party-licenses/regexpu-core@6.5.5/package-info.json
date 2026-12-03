@@ -1,0 +1,8 @@
+{
+  "name": "regexpu-core",
+  "version": "6.5.5",
+  "license": "MIT",
+  "files": [
+    "third-party-licenses/regexpu-core@6.5.5/LICENSE-MIT.txt"
+  ]
+}

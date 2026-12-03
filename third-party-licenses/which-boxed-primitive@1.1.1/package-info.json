@@ -1,0 +1,8 @@
+{
+  "name": "which-boxed-primitive",
+  "version": "1.1.1",
+  "license": "MIT",
+  "files": [
+    "third-party-licenses/which-boxed-primitive@1.1.1/LICENSE"
+  ]
+}

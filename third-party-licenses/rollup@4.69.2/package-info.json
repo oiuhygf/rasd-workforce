@@ -1,0 +1,8 @@
+{
+  "name": "rollup",
+  "version": "4.69.2",
+  "license": "MIT",
+  "files": [
+    "third-party-licenses/rollup@4.69.2/LICENSE.md"
+  ]
+}

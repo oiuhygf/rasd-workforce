@@ -1,0 +1,8 @@
+{
+  "name": "tempy",
+  "version": "0.6.0",
+  "license": "MIT",
+  "files": [
+    "third-party-licenses/tempy@0.6.0/license"
+  ]
+}

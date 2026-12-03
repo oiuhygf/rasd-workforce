@@ -1,0 +1,8 @@
+{
+  "name": "@types/express",
+  "version": "5.0.6",
+  "license": "MIT",
+  "files": [
+    "third-party-licenses/@types_express@5.0.6/LICENSE"
+  ]
+}

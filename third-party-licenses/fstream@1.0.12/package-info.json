@@ -1,0 +1,8 @@
+{
+  "name": "fstream",
+  "version": "1.0.12",
+  "license": "ISC",
+  "files": [
+    "third-party-licenses/fstream@1.0.12/LICENSE"
+  ]
+}

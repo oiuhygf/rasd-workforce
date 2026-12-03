@@ -1,0 +1,8 @@
+{
+  "name": "xmlchars",
+  "version": "2.2.0",
+  "license": "MIT",
+  "files": [
+    "third-party-licenses/xmlchars@2.2.0/LICENSE"
+  ]
+}

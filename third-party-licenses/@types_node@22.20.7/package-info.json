@@ -1,0 +1,8 @@
+{
+  "name": "@types/node",
+  "version": "22.20.7",
+  "license": "MIT",
+  "files": [
+    "third-party-licenses/@types_node@22.20.7/LICENSE"
+  ]
+}

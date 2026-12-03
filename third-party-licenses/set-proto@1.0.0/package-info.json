@@ -1,0 +1,8 @@
+{
+  "name": "set-proto",
+  "version": "1.0.0",
+  "license": "MIT",
+  "files": [
+    "third-party-licenses/set-proto@1.0.0/LICENSE"
+  ]
+}

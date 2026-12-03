@@ -1,0 +1,8 @@
+{
+  "name": "@types/papaparse",
+  "version": "5.5.2",
+  "license": "MIT",
+  "files": [
+    "third-party-licenses/@types_papaparse@5.5.2/LICENSE"
+  ]
+}

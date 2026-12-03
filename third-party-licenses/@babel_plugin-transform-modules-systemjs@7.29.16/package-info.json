@@ -1,0 +1,8 @@
+{
+  "name": "@babel/plugin-transform-modules-systemjs",
+  "version": "7.29.16",
+  "license": "MIT",
+  "files": [
+    "third-party-licenses/@babel_plugin-transform-modules-systemjs@7.29.16/LICENSE"
+  ]
+}

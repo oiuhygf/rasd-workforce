@@ -1,0 +1,8 @@
+{
+  "name": "yallist",
+  "version": "3.1.1",
+  "license": "ISC",
+  "files": [
+    "third-party-licenses/yallist@3.1.1/LICENSE"
+  ]
+}

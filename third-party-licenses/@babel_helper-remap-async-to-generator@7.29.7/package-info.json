@@ -1,0 +1,8 @@
+{
+  "name": "@babel/helper-remap-async-to-generator",
+  "version": "7.29.7",
+  "license": "MIT",
+  "files": [
+    "third-party-licenses/@babel_helper-remap-async-to-generator@7.29.7/LICENSE"
+  ]
+}

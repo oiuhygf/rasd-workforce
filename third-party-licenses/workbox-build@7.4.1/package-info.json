@@ -1,0 +1,8 @@
+{
+  "name": "workbox-build",
+  "version": "7.4.1",
+  "license": "MIT",
+  "files": [
+    "third-party-licenses/workbox-build@7.4.1/LICENSE"
+  ]
+}

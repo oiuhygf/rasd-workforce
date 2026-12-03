@@ -1,0 +1,8 @@
+{
+  "name": "@babel/plugin-transform-object-rest-spread",
+  "version": "7.29.7",
+  "license": "MIT",
+  "files": [
+    "third-party-licenses/@babel_plugin-transform-object-rest-spread@7.29.7/LICENSE"
+  ]
+}

@@ -1,0 +1,11 @@
+# Replace this documentation domain with your own HTTPS domain.
+# Run Caddy on the host; the app listens on loopback port 3000.
+payroll.example.com {
+    encode zstd gzip
+    reverse_proxy 127.0.0.1:3000 {
+        header_up -X-Forwarded-For
+        header_up X-Forwarded-For {remote_host}
+        header_up X-Forwarded-Proto {scheme}
+        header_up Host {host}
+    }
+}

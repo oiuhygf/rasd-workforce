@@ -1,0 +1,8 @@
+{
+  "name": "use-sync-external-store",
+  "version": "1.7.0",
+  "license": "MIT",
+  "files": [
+    "third-party-licenses/use-sync-external-store@1.7.0/LICENSE"
+  ]
+}

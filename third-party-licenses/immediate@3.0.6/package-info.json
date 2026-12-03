@@ -1,0 +1,8 @@
+{
+  "name": "immediate",
+  "version": "3.0.6",
+  "license": "MIT",
+  "files": [
+    "third-party-licenses/immediate@3.0.6/LICENSE.txt"
+  ]
+}

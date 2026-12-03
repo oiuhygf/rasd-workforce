@@ -1,0 +1,8 @@
+{
+  "name": "typed-array-byte-offset",
+  "version": "1.0.5",
+  "license": "MIT",
+  "files": [
+    "third-party-licenses/typed-array-byte-offset@1.0.5/LICENSE"
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "name": "http-errors",
+  "version": "2.0.1",
+  "license": "MIT",
+  "files": [
+    "third-party-licenses/http-errors@2.0.1/LICENSE"
+  ]
+}

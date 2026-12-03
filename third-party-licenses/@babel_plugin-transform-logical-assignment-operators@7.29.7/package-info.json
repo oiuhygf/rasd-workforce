@@ -1,0 +1,8 @@
+{
+  "name": "@babel/plugin-transform-logical-assignment-operators",
+  "version": "7.29.7",
+  "license": "MIT",
+  "files": [
+    "third-party-licenses/@babel_plugin-transform-logical-assignment-operators@7.29.7/LICENSE"
+  ]
+}

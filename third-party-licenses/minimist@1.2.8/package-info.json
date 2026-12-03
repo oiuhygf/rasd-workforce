@@ -1,0 +1,8 @@
+{
+  "name": "minimist",
+  "version": "1.2.8",
+  "license": "MIT",
+  "files": [
+    "third-party-licenses/minimist@1.2.8/LICENSE"
+  ]
+}

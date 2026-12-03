@@ -1,0 +1,8 @@
+{
+  "name": "lodash.isboolean",
+  "version": "3.0.3",
+  "license": "MIT",
+  "files": [
+    "third-party-licenses/lodash.isboolean@3.0.3/LICENSE"
+  ]
+}

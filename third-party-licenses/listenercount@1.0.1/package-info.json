@@ -1,0 +1,8 @@
+{
+  "name": "listenercount",
+  "version": "1.0.1",
+  "license": "ISC",
+  "files": [
+    "third-party-licenses/listenercount@1.0.1/LICENSE.md"
+  ]
+}

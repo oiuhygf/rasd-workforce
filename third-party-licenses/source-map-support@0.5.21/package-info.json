@@ -1,0 +1,8 @@
+{
+  "name": "source-map-support",
+  "version": "0.5.21",
+  "license": "MIT",
+  "files": [
+    "third-party-licenses/source-map-support@0.5.21/LICENSE.md"
+  ]
+}

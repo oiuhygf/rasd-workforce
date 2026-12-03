@@ -1,0 +1,8 @@
+{
+  "name": "ms",
+  "version": "2.1.3",
+  "license": "MIT",
+  "files": [
+    "third-party-licenses/ms@2.1.3/license.md"
+  ]
+}

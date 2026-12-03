@@ -1,0 +1,8 @@
+{
+  "name": "pretty-bytes",
+  "version": "6.1.1",
+  "license": "MIT",
+  "files": [
+    "third-party-licenses/pretty-bytes@6.1.1/license"
+  ]
+}

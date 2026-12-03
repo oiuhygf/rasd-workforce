@@ -1,0 +1,8 @@
+{
+  "name": "tinyglobby",
+  "version": "0.2.17",
+  "license": "MIT",
+  "files": [
+    "third-party-licenses/tinyglobby@0.2.17/LICENSE"
+  ]
+}

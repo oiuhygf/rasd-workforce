@@ -1,0 +1,8 @@
+{
+  "name": "is-array-buffer",
+  "version": "3.0.5",
+  "license": "MIT",
+  "files": [
+    "third-party-licenses/is-array-buffer@3.0.5/LICENSE"
+  ]
+}

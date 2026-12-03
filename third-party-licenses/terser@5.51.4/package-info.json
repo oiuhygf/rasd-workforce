@@ -1,0 +1,8 @@
+{
+  "name": "terser",
+  "version": "5.51.4",
+  "license": "BSD-2-Clause",
+  "files": [
+    "third-party-licenses/terser@5.51.4/LICENSE"
+  ]
+}

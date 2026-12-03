@@ -1,0 +1,8 @@
+{
+  "name": "is-regexp",
+  "version": "1.0.0",
+  "license": "MIT",
+  "files": [
+    "third-party-licenses/is-regexp@1.0.0/readme.md"
+  ]
+}

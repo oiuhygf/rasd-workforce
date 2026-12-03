@@ -1,0 +1,8 @@
+{
+  "name": "@rollup/plugin-babel",
+  "version": "6.1.0",
+  "license": "MIT",
+  "files": [
+    "third-party-licenses/@rollup_plugin-babel@6.1.0/LICENSE"
+  ]
+}

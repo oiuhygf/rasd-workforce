@@ -1,0 +1,8 @@
+{
+  "name": "@babel/plugin-transform-modules-umd",
+  "version": "7.29.14",
+  "license": "MIT",
+  "files": [
+    "third-party-licenses/@babel_plugin-transform-modules-umd@7.29.14/LICENSE"
+  ]
+}

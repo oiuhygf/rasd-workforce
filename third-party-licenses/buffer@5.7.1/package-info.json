@@ -1,0 +1,8 @@
+{
+  "name": "buffer",
+  "version": "5.7.1",
+  "license": "MIT",
+  "files": [
+    "third-party-licenses/buffer@5.7.1/LICENSE"
+  ]
+}

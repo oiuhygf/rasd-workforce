@@ -1,0 +1,8 @@
+{
+  "name": "source-map-js",
+  "version": "1.3.0",
+  "license": "BSD-3-Clause",
+  "files": [
+    "third-party-licenses/source-map-js@1.3.0/LICENSE"
+  ]
+}

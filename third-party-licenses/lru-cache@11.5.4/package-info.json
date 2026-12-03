@@ -1,0 +1,8 @@
+{
+  "name": "lru-cache",
+  "version": "11.5.4",
+  "license": "BlueOak-1.0.0",
+  "files": [
+    "third-party-licenses/lru-cache@11.5.4/LICENSE.md"
+  ]
+}

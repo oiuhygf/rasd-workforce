@@ -1,0 +1,8 @@
+{
+  "name": "@babel/parser",
+  "version": "7.29.15",
+  "license": "MIT",
+  "files": [
+    "third-party-licenses/@babel_parser@7.29.15/LICENSE"
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "name": "toidentifier",
+  "version": "1.0.1",
+  "license": "MIT",
+  "files": [
+    "third-party-licenses/toidentifier@1.0.1/LICENSE"
+  ]
+}

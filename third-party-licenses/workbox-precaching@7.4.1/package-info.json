@@ -1,0 +1,8 @@
+{
+  "name": "workbox-precaching",
+  "version": "7.4.1",
+  "license": "MIT",
+  "files": [
+    "third-party-licenses/workbox-precaching@7.4.1/LICENSE"
+  ]
+}

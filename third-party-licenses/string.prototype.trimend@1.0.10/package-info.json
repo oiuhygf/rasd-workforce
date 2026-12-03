@@ -1,0 +1,8 @@
+{
+  "name": "string.prototype.trimend",
+  "version": "1.0.10",
+  "license": "MIT",
+  "files": [
+    "third-party-licenses/string.prototype.trimend@1.0.10/LICENSE"
+  ]
+}

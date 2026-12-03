@@ -1,0 +1,8 @@
+{
+  "name": "inherits",
+  "version": "2.0.4",
+  "license": "ISC",
+  "files": [
+    "third-party-licenses/inherits@2.0.4/LICENSE"
+  ]
+}

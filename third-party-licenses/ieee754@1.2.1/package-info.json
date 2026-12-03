@@ -1,0 +1,8 @@
+{
+  "name": "ieee754",
+  "version": "1.2.1",
+  "license": "BSD-3-Clause",
+  "files": [
+    "third-party-licenses/ieee754@1.2.1/LICENSE"
+  ]
+}

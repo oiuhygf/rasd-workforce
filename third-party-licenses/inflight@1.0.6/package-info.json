@@ -1,0 +1,8 @@
+{
+  "name": "inflight",
+  "version": "1.0.6",
+  "license": "ISC",
+  "files": [
+    "third-party-licenses/inflight@1.0.6/LICENSE"
+  ]
+}

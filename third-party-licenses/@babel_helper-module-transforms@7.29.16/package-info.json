@@ -1,0 +1,8 @@
+{
+  "name": "@babel/helper-module-transforms",
+  "version": "7.29.16",
+  "license": "MIT",
+  "files": [
+    "third-party-licenses/@babel_helper-module-transforms@7.29.16/LICENSE"
+  ]
+}

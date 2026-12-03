@@ -1,0 +1,8 @@
+{
+  "name": "type-fest",
+  "version": "0.16.0",
+  "license": "(MIT OR CC0-1.0)",
+  "files": [
+    "third-party-licenses/type-fest@0.16.0/license"
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "name": "esbuild",
+  "version": "0.28.2",
+  "license": "MIT",
+  "files": [
+    "third-party-licenses/esbuild@0.28.2/LICENSE.md"
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "name": "mkdirp",
+  "version": "0.5.6",
+  "license": "MIT",
+  "files": [
+    "third-party-licenses/mkdirp@0.5.6/LICENSE"
+  ]
+}

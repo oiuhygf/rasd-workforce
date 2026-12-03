@@ -1,0 +1,8 @@
+{
+  "name": "glob",
+  "version": "7.2.3",
+  "license": "ISC",
+  "files": [
+    "third-party-licenses/glob@7.2.3/LICENSE"
+  ]
+}

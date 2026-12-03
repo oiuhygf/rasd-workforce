@@ -1,0 +1,8 @@
+{
+  "name": "@babel/helper-member-expression-to-functions",
+  "version": "7.29.14",
+  "license": "MIT",
+  "files": [
+    "third-party-licenses/@babel_helper-member-expression-to-functions@7.29.14/LICENSE"
+  ]
+}

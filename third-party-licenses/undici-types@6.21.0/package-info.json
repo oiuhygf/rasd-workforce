@@ -1,0 +1,8 @@
+{
+  "name": "undici-types",
+  "version": "6.21.0",
+  "license": "MIT",
+  "files": [
+    "third-party-licenses/undici-types@6.21.0/LICENSE"
+  ]
+}

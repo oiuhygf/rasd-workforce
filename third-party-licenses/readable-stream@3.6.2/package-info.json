@@ -1,0 +1,8 @@
+{
+  "name": "readable-stream",
+  "version": "3.6.2",
+  "license": "MIT",
+  "files": [
+    "third-party-licenses/readable-stream@3.6.2/LICENSE"
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "name": "semver",
+  "version": "6.3.2",
+  "license": "ISC",
+  "files": [
+    "third-party-licenses/semver@6.3.2/LICENSE"
+  ]
+}

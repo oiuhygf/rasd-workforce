@@ -1,0 +1,8 @@
+{
+  "name": "buffer-indexof-polyfill",
+  "version": "1.0.2",
+  "license": "MIT",
+  "files": [
+    "third-party-licenses/buffer-indexof-polyfill@1.0.2/LICENSE"
+  ]
+}

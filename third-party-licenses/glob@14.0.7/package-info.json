@@ -1,0 +1,8 @@
+{
+  "name": "glob",
+  "version": "14.0.7",
+  "license": "BlueOak-1.0.0",
+  "files": [
+    "third-party-licenses/glob@14.0.7/LICENSE.md"
+  ]
+}

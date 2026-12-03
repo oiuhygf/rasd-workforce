@@ -1,0 +1,8 @@
+{
+  "name": "json5",
+  "version": "2.2.3",
+  "license": "MIT",
+  "files": [
+    "third-party-licenses/json5@2.2.3/LICENSE.md"
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "name": "workbox-navigation-preload",
+  "version": "7.4.1",
+  "license": "MIT",
+  "files": [
+    "third-party-licenses/workbox-navigation-preload@7.4.1/LICENSE"
+  ]
+}

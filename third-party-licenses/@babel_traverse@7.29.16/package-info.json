@@ -1,0 +1,8 @@
+{
+  "name": "@babel/traverse",
+  "version": "7.29.16",
+  "license": "MIT",
+  "files": [
+    "third-party-licenses/@babel_traverse@7.29.16/LICENSE"
+  ]
+}

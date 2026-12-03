@@ -1,0 +1,8 @@
+{
+  "name": "lodash.isfunction",
+  "version": "3.0.9",
+  "license": "MIT",
+  "files": [
+    "third-party-licenses/lodash.isfunction@3.0.9/LICENSE"
+  ]
+}

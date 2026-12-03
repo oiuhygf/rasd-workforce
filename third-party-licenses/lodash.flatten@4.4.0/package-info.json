@@ -1,0 +1,8 @@
+{
+  "name": "lodash.flatten",
+  "version": "4.4.0",
+  "license": "MIT",
+  "files": [
+    "third-party-licenses/lodash.flatten@4.4.0/LICENSE"
+  ]
+}

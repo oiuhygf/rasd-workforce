@@ -1,0 +1,8 @@
+{
+  "name": "is-weakmap",
+  "version": "2.0.2",
+  "license": "MIT",
+  "files": [
+    "third-party-licenses/is-weakmap@2.0.2/LICENSE"
+  ]
+}

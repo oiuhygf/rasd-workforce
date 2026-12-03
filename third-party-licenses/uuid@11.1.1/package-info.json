@@ -1,0 +1,8 @@
+{
+  "name": "uuid",
+  "version": "11.1.1",
+  "license": "MIT",
+  "files": [
+    "third-party-licenses/uuid@11.1.1/LICENSE.md"
+  ]
+}

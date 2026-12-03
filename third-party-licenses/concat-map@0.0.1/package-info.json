@@ -1,0 +1,8 @@
+{
+  "name": "concat-map",
+  "version": "0.0.1",
+  "license": "MIT",
+  "files": [
+    "third-party-licenses/concat-map@0.0.1/LICENSE"
+  ]
+}

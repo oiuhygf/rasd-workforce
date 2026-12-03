@@ -1,0 +1,8 @@
+{
+  "name": "is-shared-array-buffer",
+  "version": "1.0.4",
+  "license": "MIT",
+  "files": [
+    "third-party-licenses/is-shared-array-buffer@1.0.4/LICENSE"
+  ]
+}

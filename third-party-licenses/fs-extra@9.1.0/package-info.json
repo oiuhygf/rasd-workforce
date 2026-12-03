@@ -1,0 +1,8 @@
+{
+  "name": "fs-extra",
+  "version": "9.1.0",
+  "license": "MIT",
+  "files": [
+    "third-party-licenses/fs-extra@9.1.0/LICENSE"
+  ]
+}

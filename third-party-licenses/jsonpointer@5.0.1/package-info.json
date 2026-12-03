@@ -1,0 +1,8 @@
+{
+  "name": "jsonpointer",
+  "version": "5.0.1",
+  "license": "MIT",
+  "files": [
+    "third-party-licenses/jsonpointer@5.0.1/LICENSE.md"
+  ]
+}

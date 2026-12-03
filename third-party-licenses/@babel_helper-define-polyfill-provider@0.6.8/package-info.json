@@ -1,0 +1,8 @@
+{
+  "name": "@babel/helper-define-polyfill-provider",
+  "version": "0.6.8",
+  "license": "MIT",
+  "files": [
+    "third-party-licenses/@babel_helper-define-polyfill-provider@0.6.8/LICENSE"
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "name": "jake",
+  "version": "10.9.4",
+  "license": "Apache-2.0",
+  "files": [
+    "third-party-licenses/jake@10.9.4/README.md"
+  ]
+}

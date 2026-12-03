@@ -1,0 +1,8 @@
+{
+  "name": "@rollup/pluginutils",
+  "version": "5.5.1",
+  "license": "MIT",
+  "files": [
+    "third-party-licenses/@rollup_pluginutils@5.5.1/LICENSE"
+  ]
+}

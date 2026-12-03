@@ -1,0 +1,8 @@
+{
+  "name": "lodash.debounce",
+  "version": "4.0.8",
+  "license": "MIT",
+  "files": [
+    "third-party-licenses/lodash.debounce@4.0.8/LICENSE"
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "name": "dunder-proto",
+  "version": "1.0.1",
+  "license": "MIT",
+  "files": [
+    "third-party-licenses/dunder-proto@1.0.1/LICENSE"
+  ]
+}

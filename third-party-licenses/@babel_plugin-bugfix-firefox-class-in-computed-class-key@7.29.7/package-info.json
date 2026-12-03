@@ -1,0 +1,8 @@
+{
+  "name": "@babel/plugin-bugfix-firefox-class-in-computed-class-key",
+  "version": "7.29.7",
+  "license": "MIT",
+  "files": [
+    "third-party-licenses/@babel_plugin-bugfix-firefox-class-in-computed-class-key@7.29.7/LICENSE"
+  ]
+}

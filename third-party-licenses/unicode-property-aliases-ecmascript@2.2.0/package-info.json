@@ -1,0 +1,8 @@
+{
+  "name": "unicode-property-aliases-ecmascript",
+  "version": "2.2.0",
+  "license": "MIT",
+  "files": [
+    "third-party-licenses/unicode-property-aliases-ecmascript@2.2.0/LICENSE-MIT.txt"
+  ]
+}

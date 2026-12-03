@@ -1,0 +1,8 @@
+{
+  "name": "recharts",
+  "version": "3.11.3",
+  "license": "MIT",
+  "files": [
+    "third-party-licenses/recharts@3.11.3/LICENSE"
+  ]
+}

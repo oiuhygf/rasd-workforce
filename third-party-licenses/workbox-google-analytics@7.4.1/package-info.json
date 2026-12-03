@@ -1,0 +1,8 @@
+{
+  "name": "workbox-google-analytics",
+  "version": "7.4.1",
+  "license": "MIT",
+  "files": [
+    "third-party-licenses/workbox-google-analytics@7.4.1/LICENSE"
+  ]
+}

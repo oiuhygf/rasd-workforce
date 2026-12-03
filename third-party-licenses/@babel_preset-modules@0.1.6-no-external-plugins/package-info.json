@@ -1,0 +1,8 @@
+{
+  "name": "@babel/preset-modules",
+  "version": "0.1.6-no-external-plugins",
+  "license": "MIT",
+  "files": [
+    "third-party-licenses/@babel_preset-modules@0.1.6-no-external-plugins/LICENSE"
+  ]
+}

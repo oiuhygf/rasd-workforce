@@ -1,0 +1,8 @@
+{
+  "name": "bl",
+  "version": "4.1.0",
+  "license": "MIT",
+  "files": [
+    "third-party-licenses/bl@4.1.0/LICENSE.md"
+  ]
+}

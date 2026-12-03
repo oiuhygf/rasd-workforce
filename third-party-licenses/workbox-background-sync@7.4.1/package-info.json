@@ -1,0 +1,8 @@
+{
+  "name": "workbox-background-sync",
+  "version": "7.4.1",
+  "license": "MIT",
+  "files": [
+    "third-party-licenses/workbox-background-sync@7.4.1/LICENSE"
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "name": "get-own-enumerable-property-symbols",
+  "version": "3.0.2",
+  "license": "ISC",
+  "files": [
+    "third-party-licenses/get-own-enumerable-property-symbols@3.0.2/LICENSE"
+  ]
+}

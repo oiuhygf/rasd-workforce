@@ -1,0 +1,8 @@
+{
+  "name": "is-core-module",
+  "version": "2.18.0",
+  "license": "MIT",
+  "files": [
+    "third-party-licenses/is-core-module@2.18.0/LICENSE"
+  ]
+}

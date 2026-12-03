@@ -1,0 +1,8 @@
+{
+  "name": "unicode-match-property-value-ecmascript",
+  "version": "2.2.1",
+  "license": "MIT",
+  "files": [
+    "third-party-licenses/unicode-match-property-value-ecmascript@2.2.1/LICENSE-MIT.txt"
+  ]
+}

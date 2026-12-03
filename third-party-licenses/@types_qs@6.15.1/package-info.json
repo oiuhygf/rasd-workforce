@@ -1,0 +1,8 @@
+{
+  "name": "@types/qs",
+  "version": "6.15.1",
+  "license": "MIT",
+  "files": [
+    "third-party-licenses/@types_qs@6.15.1/LICENSE"
+  ]
+}

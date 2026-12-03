@@ -1,0 +1,8 @@
+{
+  "name": "is-module",
+  "version": "1.0.0",
+  "license": "MIT",
+  "files": [
+    "third-party-licenses/is-module@1.0.0/README.md"
+  ]
+}

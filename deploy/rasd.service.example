@@ -1,0 +1,29 @@
+# Review user, paths, and the Node.js executable before installing this example.
+[Unit]
+Description=Rasd attendance and payroll
+After=network.target
+
+[Service]
+Type=simple
+User=rasd
+Group=rasd
+WorkingDirectory=/opt/rasd
+ExecStart=/usr/bin/node --env-file-if-exists=/opt/rasd/.env /opt/rasd/server/index.mjs
+Environment=NODE_ENV=production
+Environment=DEMO_MODE=false
+Environment=HOST=127.0.0.1
+Environment=RASD_LOCAL_HTTP=false
+Environment=TZ=Asia/Baghdad
+Restart=on-failure
+RestartSec=5
+TimeoutStopSec=30
+UMask=0077
+NoNewPrivileges=true
+PrivateTmp=true
+ProtectHome=true
+ProtectSystem=strict
+ReadWritePaths=/opt/rasd/data
+RestrictAddressFamilies=AF_INET AF_INET6 AF_UNIX
+
+[Install]
+WantedBy=multi-user.target

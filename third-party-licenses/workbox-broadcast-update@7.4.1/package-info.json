@@ -1,0 +1,8 @@
+{
+  "name": "workbox-broadcast-update",
+  "version": "7.4.1",
+  "license": "MIT",
+  "files": [
+    "third-party-licenses/workbox-broadcast-update@7.4.1/LICENSE"
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "name": "fast-json-stable-stringify",
+  "version": "2.1.0",
+  "license": "MIT",
+  "files": [
+    "third-party-licenses/fast-json-stable-stringify@2.1.0/LICENSE"
+  ]
+}

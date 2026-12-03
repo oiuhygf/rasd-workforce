@@ -1,0 +1,8 @@
+{
+  "name": "typed-array-buffer",
+  "version": "1.0.3",
+  "license": "MIT",
+  "files": [
+    "third-party-licenses/typed-array-buffer@1.0.3/LICENSE"
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "name": "unzipper",
+  "version": "0.10.14",
+  "license": "MIT",
+  "files": [
+    "third-party-licenses/unzipper@0.10.14/LICENSE"
+  ]
+}

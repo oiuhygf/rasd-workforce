@@ -1,0 +1,8 @@
+{
+  "name": "@babel/template",
+  "version": "7.29.7",
+  "license": "MIT",
+  "files": [
+    "third-party-licenses/@babel_template@7.29.7/LICENSE"
+  ]
+}

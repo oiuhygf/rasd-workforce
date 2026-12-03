@@ -1,0 +1,8 @@
+{
+  "name": "@rollup/plugin-node-resolve",
+  "version": "16.0.3",
+  "license": "MIT",
+  "files": [
+    "third-party-licenses/@rollup_plugin-node-resolve@16.0.3/LICENSE"
+  ]
+}

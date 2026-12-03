@@ -1,0 +1,38 @@
+/* Full, continuous cell borders match the corrected weekly payroll reference. */
+.weekly-form-viewport{position:relative;max-width:100%;max-height:1050px;overflow:auto;background:#eef1f4;border-block:1px solid #e1e7ec;scrollbar-width:thin}
+.weekly-form-stack{display:flex;flex-direction:column;align-items:center;gap:26px;min-width:max-content;padding:20px 24px 28px}
+.weekly-form-sheet-shell{width:210mm;flex:none}
+.weekly-form-page-meta{display:flex;align-items:center;justify-content:space-between;gap:16px;margin:0 3px 10px;color:#7d8e9f;font-size:11px;line-height:1.8}
+.weekly-form-page-meta strong{color:#617e6b;font-weight:500}.weekly-form-page-meta bdi{font-family:Inter,sans-serif;font-size:10px}
+.weekly-form-sheet{box-sizing:border-box;width:210mm;min-height:297mm;padding:19mm 15.5mm 15mm 6.5mm;background:#fff;color:#000;border:0;box-shadow:0 2px 15px #172b4212;font-family:'Times New Roman','Noto Naskh Arabic',serif;font-weight:400;direction:rtl;letter-spacing:normal;line-height:1.2}
+.weekly-form-title{min-height:6mm;margin:0 0 2.2mm;padding:0;font:400 9pt/6mm 'Times New Roman','Noto Naskh Arabic',serif;text-align:center;color:#000;overflow-wrap:anywhere;letter-spacing:normal}
+.weekly-form-table{width:188mm;border-collapse:collapse;border-spacing:0;table-layout:fixed;border:1pt solid #000;background:#fff;direction:rtl;color:#000;font:400 9pt/1.15 'Times New Roman','Noto Naskh Arabic',serif;text-align:center;white-space:normal}
+.weekly-form-table th,.weekly-form-table td{box-sizing:border-box;padding:0 .5mm;border:.5pt solid #000;background:#fff;color:#000;text-align:center;vertical-align:middle;font-weight:400;letter-spacing:normal}
+.weekly-form-table thead{display:table-header-group}.weekly-form-table thead tr{height:16.5mm}.weekly-form-table thead th{height:16.5mm;line-height:1.4;font-size:9pt}
+.weekly-form-table tbody tr{height:7.92mm}.weekly-form-table tbody td{height:7.92mm}
+.weekly-form-table .weekly-form-number{direction:ltr;unicode-bidi:isolate;white-space:nowrap;font-family:'Times New Roman',serif;font-size:9.5pt;font-variant-numeric:tabular-nums;font-weight:400;color:#000;letter-spacing:normal}
+.weekly-form-name{overflow-wrap:anywhere;font-size:9pt;line-height:1.08}.weekly-form-name>span{display:inline-block;max-width:100%}.weekly-form-trade{font-size:8.5pt;line-height:1.1;overflow-wrap:anywhere}
+.weekly-form-signature{font-family:'Times New Roman','Noto Naskh Arabic',serif}
+.weekly-form-table tfoot{display:table-row-group}.weekly-form-table tfoot tr{height:8.5mm}.weekly-form-table tfoot th,.weekly-form-table tfoot td{height:8.5mm;font-size:9pt;background:#fff;color:#000;font-weight:400}.weekly-form-table tfoot th{font-weight:700}.weekly-form-table tfoot .weekly-form-total{font-size:9.5pt}
+.weekly-form-signatures{display:grid;grid-template-columns:46.72% 21.2% 32.08%;align-items:center;min-height:6mm;margin-top:10mm;text-align:center;direction:rtl;font:400 8pt/6mm 'Times New Roman','Noto Naskh Arabic',serif;color:#000}
+.weekly-form-grand-total{display:flex;align-items:center;justify-content:space-between;padding:19px 23px;gap:16px;background:#f7fbf8;border-top:1px solid #e3ece6;color:#628170}.weekly-form-grand-total>span{font-size:12px}.weekly-form-grand-total small{display:block;font-size:10px;color:#8aa091;margin-top:3px}.weekly-form-grand-total bdi{font-family:Inter,sans-serif}.weekly-form-grand-total>strong{display:flex;align-items:baseline;gap:8px;font-size:23px;font-weight:600;color:#3f7956}.weekly-form-grand-total>strong>span{font-size:10px;font-weight:400;color:#8aab94}
+.weekly-form-pagination-note{font-size:10px;line-height:1.9;color:#8fa099;padding:12px 23px 15px;border-top:1px solid #e8eeea}
+.weekly-form-preview .payroll-document-heading{border-bottom:0}.weekly-form-preview .payroll-document-heading h2{font-size:17px}.weekly-form-preview .payroll-document-meta small{max-width:280px}.weekly-form-template-note{display:flex;align-items:flex-start;gap:7px;margin:0 23px 4px;font-size:10px;line-height:1.9;color:#8b9b91}.weekly-form-template-note svg{margin-top:2px;color:#83aa91}
+@media(max-width:767px){.weekly-form-stack{padding:15px 16px 20px;gap:20px}.weekly-form-viewport{max-height:880px}.weekly-form-grand-total{padding:16px;gap:10px}.weekly-form-grand-total>span{font-size:10px}.weekly-form-grand-total>strong{font-size:20px}.weekly-form-grand-total small{font-size:9px}.weekly-form-pagination-note{padding:12px 16px;font-size:9px}.weekly-form-template-note{margin-inline:16px;font-size:9px}.weekly-form-preview .payroll-document-heading h2{font-size:14px}}
+@page weekly-payroll{size:A4 portrait;margin:19mm 15.5mm 15mm 6.5mm}
+@media print{
+  .weekly-form-preview{display:block!important;border:0!important;box-shadow:none!important;background:#fff!important;margin:0!important;padding:0!important;overflow:visible!important}
+  .weekly-form-viewport,.weekly-form-stack,.weekly-form-sheet-shell{display:block!important;width:auto!important;min-width:0!important;max-width:none!important;height:auto!important;max-height:none!important;overflow:visible!important;border:0!important;box-shadow:none!important;margin:0!important;padding:0!important;background:#fff!important}
+  .weekly-form-sheet{page:weekly-payroll;break-inside:avoid;page-break-inside:avoid;break-after:page;page-break-after:always;box-sizing:border-box!important;width:188mm!important;min-height:260mm!important;height:auto!important;padding:0!important;margin:0!important;border:0!important;box-shadow:none!important;color:#000!important;background:#fff!important;letter-spacing:normal!important}
+  .weekly-form-sheet-shell:last-child .weekly-form-sheet{break-after:auto;page-break-after:auto}
+  .weekly-form-title{font:400 9pt/6mm 'Times New Roman','Noto Naskh Arabic',serif!important;min-height:6mm!important;margin:0 0 2.2mm!important;color:#000!important;text-align:center!important}
+  .weekly-form-table{width:188mm!important;min-width:188mm!important;margin:0!important;font:400 9pt/1.15 'Times New Roman','Noto Naskh Arabic',serif!important;color:#000!important;border:1pt solid #000!important}
+  .weekly-form-table thead{display:table-header-group!important}.weekly-form-table tfoot{display:table-row-group!important}.weekly-form-table tr{break-inside:avoid;page-break-inside:avoid}
+  .weekly-form-table th,.weekly-form-table td{padding:0 .5mm!important;background:#fff!important;color:#000!important;font-weight:400!important;text-align:center!important;vertical-align:middle!important;letter-spacing:normal!important}
+  .weekly-form-table thead tr,.weekly-form-table thead th{height:16.5mm!important;font-size:9pt!important}
+  .weekly-form-table tbody tr,.weekly-form-table tbody td{height:7.92mm!important}
+  .weekly-form-table .weekly-form-number{font-family:'Times New Roman',serif!important;font-size:9.5pt!important;color:#000!important}
+  .weekly-form-table tfoot tr,.weekly-form-table tfoot th,.weekly-form-table tfoot td{height:8.5mm!important;font-size:9pt!important;background:#fff!important;color:#000!important}.weekly-form-table tfoot th{font-weight:700!important}
+  .weekly-form-table tfoot .weekly-form-total{font-size:9.5pt!important}
+  .weekly-form-signatures{display:grid!important;grid-template-columns:46.72% 21.2% 32.08%!important;margin-top:10mm!important;min-height:6mm!important;font:400 8pt/6mm 'Times New Roman','Noto Naskh Arabic',serif!important;color:#000!important;break-inside:avoid;page-break-inside:avoid}
+}

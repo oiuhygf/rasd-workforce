@@ -1,0 +1,8 @@
+{
+  "name": "@babel/plugin-transform-optional-chaining",
+  "version": "7.29.16",
+  "license": "MIT",
+  "files": [
+    "third-party-licenses/@babel_plugin-transform-optional-chaining@7.29.16/LICENSE"
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "name": "@babel/plugin-transform-literals",
+  "version": "7.29.7",
+  "license": "MIT",
+  "files": [
+    "third-party-licenses/@babel_plugin-transform-literals@7.29.7/LICENSE"
+  ]
+}

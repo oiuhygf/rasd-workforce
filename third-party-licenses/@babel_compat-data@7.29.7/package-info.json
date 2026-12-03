@@ -1,0 +1,8 @@
+{
+  "name": "@babel/compat-data",
+  "version": "7.29.7",
+  "license": "MIT",
+  "files": [
+    "third-party-licenses/@babel_compat-data@7.29.7/LICENSE"
+  ]
+}

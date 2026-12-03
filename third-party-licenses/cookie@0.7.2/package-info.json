@@ -1,0 +1,8 @@
+{
+  "name": "cookie",
+  "version": "0.7.2",
+  "license": "MIT",
+  "files": [
+    "third-party-licenses/cookie@0.7.2/LICENSE"
+  ]
+}

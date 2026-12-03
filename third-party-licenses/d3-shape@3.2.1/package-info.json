@@ -1,0 +1,8 @@
+{
+  "name": "d3-shape",
+  "version": "3.2.1",
+  "license": "ISC",
+  "files": [
+    "third-party-licenses/d3-shape@3.2.1/LICENSE"
+  ]
+}

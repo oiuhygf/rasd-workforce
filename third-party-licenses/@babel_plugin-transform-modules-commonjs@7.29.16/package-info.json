@@ -1,0 +1,8 @@
+{
+  "name": "@babel/plugin-transform-modules-commonjs",
+  "version": "7.29.16",
+  "license": "MIT",
+  "files": [
+    "third-party-licenses/@babel_plugin-transform-modules-commonjs@7.29.16/LICENSE"
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "name": "@jridgewell/sourcemap-codec",
+  "version": "1.6.0",
+  "license": "MIT",
+  "files": [
+    "third-party-licenses/@jridgewell_sourcemap-codec@1.6.0/LICENSE"
+  ]
+}

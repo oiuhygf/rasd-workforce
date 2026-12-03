@@ -1,0 +1,8 @@
+{
+  "name": "exceljs",
+  "version": "4.4.0",
+  "license": "MIT",
+  "files": [
+    "third-party-licenses/exceljs@4.4.0/LICENSE"
+  ]
+}

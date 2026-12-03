@@ -1,0 +1,8 @@
+{
+  "name": "lodash.difference",
+  "version": "4.5.0",
+  "license": "MIT",
+  "files": [
+    "third-party-licenses/lodash.difference@4.5.0/LICENSE"
+  ]
+}

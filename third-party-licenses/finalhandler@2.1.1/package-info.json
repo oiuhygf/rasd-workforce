@@ -1,0 +1,8 @@
+{
+  "name": "finalhandler",
+  "version": "2.1.1",
+  "license": "MIT",
+  "files": [
+    "third-party-licenses/finalhandler@2.1.1/LICENSE"
+  ]
+}

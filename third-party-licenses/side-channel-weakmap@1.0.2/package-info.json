@@ -1,0 +1,8 @@
+{
+  "name": "side-channel-weakmap",
+  "version": "1.0.2",
+  "license": "MIT",
+  "files": [
+    "third-party-licenses/side-channel-weakmap@1.0.2/LICENSE"
+  ]
+}

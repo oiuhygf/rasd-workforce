@@ -1,0 +1,8 @@
+{
+  "name": "object.assign",
+  "version": "4.1.7",
+  "license": "MIT",
+  "files": [
+    "third-party-licenses/object.assign@4.1.7/LICENSE"
+  ]
+}

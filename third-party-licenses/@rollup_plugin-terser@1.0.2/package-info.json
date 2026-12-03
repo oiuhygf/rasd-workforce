@@ -1,0 +1,8 @@
+{
+  "name": "@rollup/plugin-terser",
+  "version": "1.0.2",
+  "license": "MIT",
+  "files": [
+    "third-party-licenses/@rollup_plugin-terser@1.0.2/LICENSE"
+  ]
+}

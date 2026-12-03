@@ -1,0 +1,8 @@
+{
+  "name": "unpipe",
+  "version": "1.0.0",
+  "license": "MIT",
+  "files": [
+    "third-party-licenses/unpipe@1.0.0/LICENSE"
+  ]
+}

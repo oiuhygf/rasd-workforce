@@ -1,0 +1,8 @@
+{
+  "name": "csstype",
+  "version": "3.2.4",
+  "license": "MIT",
+  "files": [
+    "third-party-licenses/csstype@3.2.4/LICENSE"
+  ]
+}

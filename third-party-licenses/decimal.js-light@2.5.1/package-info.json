@@ -1,0 +1,8 @@
+{
+  "name": "decimal.js-light",
+  "version": "2.5.1",
+  "license": "MIT",
+  "files": [
+    "third-party-licenses/decimal.js-light@2.5.1/LICENCE.md"
+  ]
+}

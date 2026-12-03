@@ -1,0 +1,8 @@
+{
+  "name": "lodash.isundefined",
+  "version": "3.0.1",
+  "license": "MIT",
+  "files": [
+    "third-party-licenses/lodash.isundefined@3.0.1/LICENSE.txt"
+  ]
+}

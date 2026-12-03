@@ -1,0 +1,8 @@
+{
+  "name": "path-parse",
+  "version": "1.0.7",
+  "license": "MIT",
+  "files": [
+    "third-party-licenses/path-parse@1.0.7/LICENSE"
+  ]
+}

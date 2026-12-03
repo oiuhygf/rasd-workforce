@@ -1,0 +1,13 @@
+node_modules/
+dist/
+data/*
+!data/README-AR.txt
+.env
+playwright-report/
+test-results/
+*.log
+*.tsbuildinfo
+.e2e/
+.release-check/
+deliverables/
+uploads/

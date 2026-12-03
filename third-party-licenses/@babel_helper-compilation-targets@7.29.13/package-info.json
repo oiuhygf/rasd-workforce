@@ -1,0 +1,8 @@
+{
+  "name": "@babel/helper-compilation-targets",
+  "version": "7.29.13",
+  "license": "MIT",
+  "files": [
+    "third-party-licenses/@babel_helper-compilation-targets@7.29.13/LICENSE"
+  ]
+}

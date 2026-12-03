@@ -1,0 +1,8 @@
+{
+  "name": "gensync",
+  "version": "1.0.0-beta.2",
+  "license": "MIT",
+  "files": [
+    "third-party-licenses/gensync@1.0.0-beta.2/LICENSE"
+  ]
+}

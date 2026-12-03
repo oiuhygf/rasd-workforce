@@ -1,0 +1,8 @@
+{
+  "name": "@types/d3-scale",
+  "version": "4.0.9",
+  "license": "MIT",
+  "files": [
+    "third-party-licenses/@types_d3-scale@4.0.9/LICENSE"
+  ]
+}

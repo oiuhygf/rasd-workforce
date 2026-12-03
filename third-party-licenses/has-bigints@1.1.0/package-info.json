@@ -1,0 +1,8 @@
+{
+  "name": "has-bigints",
+  "version": "1.1.0",
+  "license": "MIT",
+  "files": [
+    "third-party-licenses/has-bigints@1.1.0/LICENSE"
+  ]
+}

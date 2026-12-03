@@ -1,0 +1,8 @@
+{
+  "name": "@rollup/plugin-replace",
+  "version": "6.0.3",
+  "license": "MIT",
+  "files": [
+    "third-party-licenses/@rollup_plugin-replace@6.0.3/LICENSE"
+  ]
+}

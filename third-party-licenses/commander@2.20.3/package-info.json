@@ -1,0 +1,8 @@
+{
+  "name": "commander",
+  "version": "2.20.3",
+  "license": "MIT",
+  "files": [
+    "third-party-licenses/commander@2.20.3/LICENSE"
+  ]
+}

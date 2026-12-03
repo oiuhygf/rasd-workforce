@@ -1,0 +1,8 @@
+{
+  "name": "call-bind-apply-helpers",
+  "version": "1.0.2",
+  "license": "MIT",
+  "files": [
+    "third-party-licenses/call-bind-apply-helpers@1.0.2/LICENSE"
+  ]
+}

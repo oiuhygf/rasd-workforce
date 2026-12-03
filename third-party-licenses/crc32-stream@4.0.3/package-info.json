@@ -1,0 +1,8 @@
+{
+  "name": "crc32-stream",
+  "version": "4.0.3",
+  "license": "MIT",
+  "files": [
+    "third-party-licenses/crc32-stream@4.0.3/LICENSE"
+  ]
+}

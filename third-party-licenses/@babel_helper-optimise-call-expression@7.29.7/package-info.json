@@ -1,0 +1,8 @@
+{
+  "name": "@babel/helper-optimise-call-expression",
+  "version": "7.29.7",
+  "license": "MIT",
+  "files": [
+    "third-party-licenses/@babel_helper-optimise-call-expression@7.29.7/LICENSE"
+  ]
+}

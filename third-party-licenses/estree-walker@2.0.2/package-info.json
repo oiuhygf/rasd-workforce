@@ -1,0 +1,8 @@
+{
+  "name": "estree-walker",
+  "version": "2.0.2",
+  "license": "MIT",
+  "files": [
+    "third-party-licenses/estree-walker@2.0.2/LICENSE"
+  ]
+}

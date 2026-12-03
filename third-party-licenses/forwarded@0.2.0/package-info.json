@@ -1,0 +1,8 @@
+{
+  "name": "forwarded",
+  "version": "0.2.0",
+  "license": "MIT",
+  "files": [
+    "third-party-licenses/forwarded@0.2.0/LICENSE"
+  ]
+}
