@@ -1,6 +1,7 @@
 import express from 'express';
 import helmet from 'helmet';
 import { randomUUID } from 'node:crypto';
+import { existsSync, mkdirSync, writeFileSync } from 'node:fs';
 import { resolve } from 'node:path';
 import { pathToFileURL } from 'node:url';
 import { z } from 'zod';
@@ -27,13 +28,14 @@ export function createApplication(db, options = {}) {
   app.use('/api', (req, res, next) => {
     res.set('Cache-Control', 'no-store, private');
     if (!['GET', 'HEAD', 'OPTIONS'].includes(req.method) && req.get('origin')) {
-      const allowed = new Set([req.get('host'), ...(process.env.TRUSTED_ORIGINS || '').split(',').filter(Boolean)]);
+      const allowed = new Set([req.get('host'), 'rasd-workforce.pages.dev', ...(process.env.TRUSTED_ORIGINS || '').split(',').filter(Boolean)]);
       try { if (!allowed.has(new URL(req.get('origin')).host) && !allowed.has(req.get('origin'))) throw new Error(); }
       catch { return next(fail(403, 'مصدر الطلب غير مسموح به', 'ORIGIN_REJECTED')); }
     }
     next();
   });
   function audit(userId, action, targetId, detail) { db.prepare('INSERT INTO audit_events(user_id,action,target_id,detail) VALUES(?,?,?,?)').run(userId, action, targetId, detail); }
+  app.get('/healthz', (_req, res) => res.json({ ok: true }));
   app.get('/api/health', (_req, res) => res.json({ ok: true }));
   const security = installSecurity(app, db, { demo, localHttp, audit, setupCode: options.setupCode });
   const { adminOnly, requirePassword } = security;
@@ -173,7 +175,15 @@ async function main() {
   const db = openDatabase(); const seeded = seedDatabase(db); const app = createApplication(db, { development });
   if (seeded?.created && demoMode && releaseEdition === 'demo') seedDemoPayments(db);
   if (development) { const { createServer } = await import('vite'); const vite = await createServer({ server: { middlewareMode: true, allowedHosts: true }, appType: 'spa' }); app.use(vite.middlewares); }
-  else { app.use(express.static(resolve('dist'), { maxAge: '1h', setHeaders(res, path) { if (path.endsWith('sw.js') || path.endsWith('index.html') || path.endsWith('.webmanifest')) res.set('Cache-Control', 'no-cache'); } })); app.get('/{*path}', (_req, res) => res.sendFile('index.html', { root: resolve('dist') })); }
+  else {
+    const distDir = resolve('dist');
+    if (!existsSync(distDir)) {
+      mkdirSync(distDir, { recursive: true });
+      writeFileSync(resolve(distDir, 'index.html'), '<!doctype html><html><body>Rasd API is running</body></html>');
+    }
+    app.use(express.static(distDir, { maxAge: '1h', setHeaders(res, path) { if (path.endsWith('sw.js') || path.endsWith('index.html') || path.endsWith('.webmanifest')) res.set('Cache-Control', 'no-cache'); } }));
+    app.get('/{*path}', (_req, res) => res.sendFile('index.html', { root: distDir }));
+  }
   const maintenance = setInterval(() => { try { app.locals.runArchiveMaintenance(); } catch (error) { console.error('[archive maintenance]', error.message); } }, 60_000); maintenance.unref();
   const server = app.listen(Number(process.env.PORT || 3000), process.env.HOST || '0.0.0.0', () => {
     console.log(`Rasd workforce ready on ${process.env.HOST || '0.0.0.0'}:${process.env.PORT || 3000} (${demoMode ? 'demo data; password required' : 'production'})`);
