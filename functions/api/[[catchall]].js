@@ -75,7 +75,8 @@ async function handleLogin(env, request) {
   await sbUpdate(env, 'users', `id=eq.${user.id}`, { failed_attempts: 0, locked_until: 0 });
   const token = randomToken(); const tokenHash = await sha256Hex(token); const expiresAt = Date.now() + 43200000;
   await sbInsert(env, 'sessions', { token_hash: tokenHash, user_id: user.id, expires_at: expiresAt });
-  const sessionData = { user: mapUser(user), expiresAt, demoMode: false, instanceId: '' };
+  const settings = await sbSelect(env, 'app_settings').catch(() => []); const sm = new Map((Array.isArray(settings) ? settings : []).map(s => [s.key, s.value]));
+  const sessionData = { user: mapUser(user), expiresAt, demoMode: false, instanceId: sm.get('instanceId') || '' };
   return json(sessionData, 200, { 'Set-Cookie': setSessionCookie(token) });
 }
 
@@ -91,7 +92,8 @@ async function handleSetup(env, request) {
   const user = await sbSelect(env, 'users', { where: 'role=eq.admin&deleted_at=is.null', single: true });
   const token = randomToken(); const tokenHash = await sha256Hex(token); const expiresAt = Date.now() + 43200000;
   await sbInsert(env, 'sessions', { token_hash: tokenHash, user_id: user.id, expires_at: expiresAt });
-  return json({ user: mapUser(user), expiresAt, demoMode: false, instanceId: '' }, 200, { 'Set-Cookie': setSessionCookie(token) });
+  const st = await sbSelect(env, 'app_settings').catch(() => []); const stm = new Map((Array.isArray(st) ? st : []).map(s => [s.key, s.value]));
+  return json({ user: mapUser(user), expiresAt, demoMode: false, instanceId: stm.get('instanceId') || '' }, 200, { 'Set-Cookie': setSessionCookie(token) });
 }
 
 // ═══════════════════════════════════════════════════════════════
@@ -469,7 +471,7 @@ export async function onRequest(context) {
     const user = await getUser(env, request);
     if (!user) return apiError('يرجى تسجيل الدخول', 401, 'UNAUTHENTICATED');
 
-    if (path === '/auth/me') return json({ user: mapUser(user), expiresAt: Date.now() + 43200000, demoMode: false, instanceId: '' });
+    if (path === '/auth/me') { const st = await sbSelect(env, 'app_settings').catch(() => []); const stm = new Map((Array.isArray(st) ? st : []).map(s => [s.key, s.value])); return json({ user: mapUser(user), expiresAt: Date.now() + 43200000, demoMode: false, instanceId: stm.get('instanceId') || '' }); }
     if (path === '/auth/logout' && method === 'POST') return handleLogout(request);
     if (path === '/bootstrap') return handleBootstrap(env, user);
 
