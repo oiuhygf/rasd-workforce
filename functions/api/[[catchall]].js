@@ -49,16 +49,17 @@ async function ensureAdmin(env) {
 // ═══════════════════════════════════════════════════════════════
 async function handleAuthConfig(env) {
   if (!env.SUPABASE_URL || !env.SUPABASE_SERVICE_KEY) {
-    return json({ demoMode: false, setupRequired: true, instanceId: '', companyName: env.COMPANY_NAME || 'رَصد', companyLogo: '', adminUsername: 'admin', supervisors: [], _error: 'متغيرات البيئة غير مضبوطة: SUPABASE_URL و SUPABASE_SERVICE_KEY' });
+    return json({ demoMode: false, setupRequired: true, instanceId: '', companyName: env.COMPANY_NAME || 'رَصد', companyLogo: '', adminUsername: 'admin', supervisors: [], _error: 'متغيرات البيئة غير مضبوطة' });
   }
-  try { await ensureAdmin(env); } catch (e) { console.error('ensureAdmin error:', e.message); }
-  const admin = await sbSelect(env, 'users', { where: 'role=eq.admin&deleted_at=is.null', single: true }).catch(() => null);
-  const settings = await sbSelect(env, 'app_settings'); const sm = new Map(settings.map(s => [s.key, s.value]));
-  const supervisors = await sbSelect(env, 'users', { where: 'role=eq.supervisor&active=eq.1&deleted_at=is.null&credential_ready=eq.1', order: 'name.asc' });
-  return json({ demoMode: false, setupRequired: false, instanceId: sm.get('instanceId') || '', companyName: sm.get('companyName') || 'رَصد', companyLogo: sm.get('companyLogo') || '', adminUsername: admin?.username || 'admin', supervisors: supervisors.map(s => ({ id: s.id, name: s.name, username: s.username })) });
+  // Lightweight: just read config, don't create admin here (avoids CPU limit)
+  const settings = await sbSelect(env, 'app_settings').catch(() => []);
+  const sm = new Map((Array.isArray(settings) ? settings : []).map(s => [s.key, s.value]));
+  const supervisors = await sbSelect(env, 'users', { where: 'role=eq.supervisor&active=eq.1&deleted_at=is.null&credential_ready=eq.1', order: 'name.asc' }).catch(() => []);
+  return json({ demoMode: false, setupRequired: false, instanceId: sm.get('instanceId') || '', companyName: sm.get('companyName') || env.COMPANY_NAME || 'رَصد', companyLogo: sm.get('companyLogo') || '', adminUsername: env.ADMIN_USERNAME || 'admin', supervisors: (Array.isArray(supervisors) ? supervisors : []).map(s => ({ id: s.id, name: s.name, username: s.username })) });
 }
 
 async function handleLogin(env, request) {
+  try { await ensureAdmin(env); } catch (e) { console.error('ensureAdmin:', e.message); }
   const body = await request.json();
   const { username, password } = body;
   if (!username || !password) return apiError('بيانات الدخول غير مكتملة', 400);
