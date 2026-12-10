@@ -143,9 +143,9 @@ async function handleListWorkers(env, user) {
 async function handleCreateWorker(env, request, user) {
   requireAdmin(user); const b = await request.json();
   if (!b.code || !b.name || !b.trade || !b.dailyWage) return apiError('بيانات العامل غير مكتملة.', 422);
-  const now = new Date().toISOString();
-  const row = await sbInsert(env, 'workers', { id: `w-${crypto.randomUUID().slice(0, 8)}`, code: b.code, name: b.name, trade: b.trade, daily_wage: b.dailyWage, active: b.active !== false ? 1 : 0, created_at: now, updated_at: now });
-  return json(mapWorker(row), 201);
+  const id = `w-${crypto.randomUUID().slice(0, 8)}`;
+  await sbInsert(env, 'workers', { id, code: b.code, name: b.name, trade: b.trade, daily_wage: b.dailyWage, active: b.active !== false ? 1 : 0, created_at: new Date().toISOString(), updated_at: new Date().toISOString() });
+  return json({ id, code: b.code, name: b.name, trade: b.trade, dailyWage: b.dailyWage, active: Boolean(b.active) }, 201);
 }
 async function handleUpdateWorker(env, request, id, user) {
   requireAdmin(user); const b = await request.json();
@@ -166,9 +166,9 @@ async function handleListSites(env, user) {
 }
 async function handleCreateSite(env, request, user) {
   requireAdmin(user); const b = await request.json();
-  const now = new Date().toISOString();
-  const row = await sbInsert(env, 'sites', { id: `s-${crypto.randomUUID().slice(0, 8)}`, code: b.code, name: b.name, location: b.location, supervisor_id: b.supervisorId || null, active: b.active !== false ? 1 : 0, color: b.color || '#159777' });
-  return json(mapSite(row), 201);
+  const id = `s-${crypto.randomUUID().slice(0, 8)}`;
+  await sbInsert(env, 'sites', { id, code: b.code, name: b.name, location: b.location, supervisor_id: b.supervisorId || null, active: b.active !== false ? 1 : 0, color: b.color || '#159777' });
+  return json({ id, code: b.code, name: b.name, location: b.location, supervisorId: b.supervisorId || null, supervisorName: null, active: Boolean(b.active), color: b.color || '#159777' }, 201);
 }
 async function handleUpdateSite(env, request, id, user) {
   requireAdmin(user); const b = await request.json();
@@ -328,8 +328,9 @@ async function handleListSupervisors(env, user) {
 async function handleCreateSupervisor(env, request, user) {
   requireAdmin(user); const b = await request.json();
   const hashed = await hashPassword(b.pin || '0000');
-  const row = await sbInsert(env, 'users', { id: `u-sup-${crypto.randomUUID().slice(0, 8)}`, username: b.username, password_hash: hashed, name: b.name, role: 'supervisor', active: b.active !== false ? 1 : 0, credential_kind: 'pin', credential_ready: 1, credential_version: 1, failed_attempts: 0, locked_until: 0, allow_daily_overrides: b.allowDailyOverrides ? 1 : 0 });
-  return json({ id: row.id, name: row.name, username: row.username, active: Boolean(row.active), pinReady: true, allowDailyOverrides: Boolean(row.allow_daily_overrides) }, 201);
+  const id = `u-sup-${crypto.randomUUID().slice(0, 8)}`;
+  await sbInsert(env, 'users', { id, username: b.username, password_hash: hashed, name: b.name, role: 'supervisor', active: b.active !== false ? 1 : 0, credential_kind: 'pin', credential_ready: 1, credential_version: 1, failed_attempts: 0, locked_until: 0, allow_daily_overrides: b.allowDailyOverrides ? 1 : 0 });
+  return json({ id, name: b.name, username: b.username, active: Boolean(b.active), pinReady: true, allowDailyOverrides: Boolean(b.allowDailyOverrides) }, 201);
 }
 
 async function handleUpdateSupervisor(env, request, id, user) {
