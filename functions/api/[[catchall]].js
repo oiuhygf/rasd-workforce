@@ -45,8 +45,11 @@ async function ensureAdmin(env) {
 //  PUBLIC ROUTES
 // ═══════════════════════════════════════════════════════════════
 async function handleAuthConfig(env) {
+  if (!env.SUPABASE_URL || !env.SUPABASE_SERVICE_KEY) {
+    return json({ demoMode: false, setupRequired: true, instanceId: '', companyName: env.COMPANY_NAME || 'رَصد', companyLogo: '', adminUsername: 'admin', supervisors: [], _error: 'متغيرات البيئة غير مضبوطة: SUPABASE_URL و SUPABASE_SERVICE_KEY' });
+  }
   await ensureAdmin(env);
-  const admin = await sbSelect(env, 'users', { where: 'role=eq.admin&deleted_at=is.null', single: true });
+  const admin = await sbSelect(env, 'users', { where: 'role=eq.admin&deleted_at=is.null', single: true }).catch(() => null);
   const settings = await sbSelect(env, 'app_settings'); const sm = new Map(settings.map(s => [s.key, s.value]));
   const supervisors = await sbSelect(env, 'users', { where: 'role=eq.supervisor&active=eq.1&deleted_at=is.null&credential_ready=eq.1', order: 'name.asc' });
   return json({ demoMode: false, setupRequired: false, instanceId: sm.get('instanceId') || '', companyName: sm.get('companyName') || 'رَصد', companyLogo: sm.get('companyLogo') || '', adminUsername: admin?.username || 'admin', supervisors: supervisors.map(s => ({ id: s.id, name: s.name, username: s.username })) });
@@ -450,6 +453,7 @@ export async function onRequest(context) {
   try {
     // ── Public ──
     if (path === '/health') return json({ ok: true });
+    if (path === '/env-check') return json({ hasSupabaseUrl: !!env.SUPABASE_URL, hasSupabaseKey: !!env.SUPABASE_SERVICE_KEY, hasAdminPassword: !!env.ADMIN_PASSWORD, supabaseUrlPrefix: (env.SUPABASE_URL || '').slice(0, 30) });
     if (path === '/auth/config') return handleAuthConfig(env);
     if (path === '/auth/login' && method === 'POST') return handleLogin(env, request);
     if (path === '/auth/setup' && method === 'POST') return handleSetup(env, request);
@@ -509,7 +513,7 @@ export async function onRequest(context) {
 
     return apiError('المسار المطلوب غير موجود', 404);
   } catch (e) {
-    console.error('API Error:', e);
-    return apiError(e.message || 'حدث خطأ في الخادم', e.status || 500, e.code || 'SERVER_ERROR');
+    console.error('API Error:', e.message, e.stack);
+    return apiError(`خطأ في الخادم: ${e.message || 'غير معروف'}`, e.status || 500, e.code || 'SERVER_ERROR');
   }
 }
