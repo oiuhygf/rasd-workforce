@@ -34,10 +34,13 @@ async function ensureAdmin(env) {
   const password = env.ADMIN_PASSWORD || 'Rasd@2026!ChangeMe';
   const hashed = await hashPassword(password);
   const now = new Date().toISOString();
-  admin = await sbInsert(env, 'users', { id: 'u-admin', username: env.ADMIN_USERNAME || 'admin', password_hash: hashed, name: env.ADMIN_NAME || 'مدير النظام', role: 'admin', active: 1, credential_kind: 'password', credential_ready: 1, credential_version: 1, failed_attempts: 0, locked_until: 0, allow_daily_overrides: 1, created_at: now, updated_at: now });
-  // Seed settings
-  const existing = await sbSelect(env, 'app_settings', { where: 'key=eq.instanceId', single: true });
-  if (!existing) await sbInsert(env, 'app_settings', [{ key: 'instanceId', value: crypto.randomUUID() }, { key: 'companyName', value: env.COMPANY_NAME || 'رَصد' }, { key: 'companyLogo', value: '' }, { key: 'idleLockMinutes', value: '15' }]);
+  try {
+    admin = await sbInsert(env, 'users', { id: 'u-admin', username: env.ADMIN_USERNAME || 'admin', password_hash: hashed, name: env.ADMIN_NAME || 'مدير النظام', role: 'admin', active: 1, credential_kind: 'password', credential_ready: 1, credential_version: 1, failed_attempts: 0, locked_until: 0, allow_daily_overrides: 1, created_at: now, updated_at: now });
+  } catch (e) { console.error('create admin error:', e.message); admin = await sbSelect(env, 'users', { where: 'role=eq.admin&deleted_at=is.null', single: true }); }
+  try {
+    const existing = await sbSelect(env, 'app_settings', { where: 'key=eq.instanceId', single: true });
+    if (!existing) { await sbInsert(env, 'app_settings', { key: 'instanceId', value: crypto.randomUUID() }); await sbInsert(env, 'app_settings', { key: 'companyName', value: env.COMPANY_NAME || 'رَصد' }).catch(() => {}); await sbInsert(env, 'app_settings', { key: 'companyLogo', value: '' }).catch(() => {}); await sbInsert(env, 'app_settings', { key: 'idleLockMinutes', value: '15' }).catch(() => {}); }
+  } catch (e) { console.error('seed settings error:', e.message); }
   return admin;
 }
 
@@ -48,7 +51,7 @@ async function handleAuthConfig(env) {
   if (!env.SUPABASE_URL || !env.SUPABASE_SERVICE_KEY) {
     return json({ demoMode: false, setupRequired: true, instanceId: '', companyName: env.COMPANY_NAME || 'رَصد', companyLogo: '', adminUsername: 'admin', supervisors: [], _error: 'متغيرات البيئة غير مضبوطة: SUPABASE_URL و SUPABASE_SERVICE_KEY' });
   }
-  await ensureAdmin(env);
+  try { await ensureAdmin(env); } catch (e) { console.error('ensureAdmin error:', e.message); }
   const admin = await sbSelect(env, 'users', { where: 'role=eq.admin&deleted_at=is.null', single: true }).catch(() => null);
   const settings = await sbSelect(env, 'app_settings'); const sm = new Map(settings.map(s => [s.key, s.value]));
   const supervisors = await sbSelect(env, 'users', { where: 'role=eq.supervisor&active=eq.1&deleted_at=is.null&credential_ready=eq.1', order: 'name.asc' });

@@ -56,21 +56,21 @@ export async function sbDelete(env, table, where) {
   return res.ok;
 }
 
-// --- Password hashing (PBKDF2 via Web Crypto) ---
+// --- Password hashing (HMAC-SHA256 via Web Crypto — fast enough for Workers) ---
 export async function hashPassword(password) {
   const salt = crypto.getRandomValues(new Uint8Array(16));
-  const key = await crypto.subtle.importKey('raw', enc.encode(password), 'PBKDF2', false, ['deriveBits']);
-  const bits = await crypto.subtle.deriveBits({ name: 'PBKDF2', salt, iterations: 5000, hash: 'SHA-256' }, key, 256);
-  return `${b64(salt)}:${b64(new Uint8Array(bits))}`;
+  const key = await crypto.subtle.importKey('raw', enc.encode(password), { name: 'HMAC', hash: 'SHA-256' }, false, ['sign']);
+  const sig = await crypto.subtle.sign('HMAC', key, salt);
+  return `${b64(salt)}:${b64(new Uint8Array(sig))}`;
 }
 
 export async function verifyPassword(password, stored) {
   try {
     const [saltB64, hashB64] = String(stored).split(':');
     const salt = unb64(saltB64); const expected = unb64(hashB64);
-    const key = await crypto.subtle.importKey('raw', enc.encode(password), 'PBKDF2', false, ['deriveBits']);
-    const bits = await crypto.subtle.deriveBits({ name: 'PBKDF2', salt, iterations: 5000, hash: 'SHA-256' }, key, 256);
-    const actual = new Uint8Array(bits);
+    const key = await crypto.subtle.importKey('raw', enc.encode(password), { name: 'HMAC', hash: 'SHA-256' }, false, ['sign']);
+    const sig = await crypto.subtle.sign('HMAC', key, salt);
+    const actual = new Uint8Array(sig);
     if (actual.length !== expected.length) return false;
     let diff = 0; for (let i = 0; i < actual.length; i++) diff |= actual[i] ^ expected[i];
     return diff === 0;
