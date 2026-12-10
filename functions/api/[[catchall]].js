@@ -35,7 +35,7 @@ async function ensureAdmin(env) {
   const hashed = await hashPassword(password);
   const now = new Date().toISOString();
   try {
-    admin = await sbInsert(env, 'users', { id: 'u-admin', username: env.ADMIN_USERNAME || 'admin', password_hash: hashed, name: env.ADMIN_NAME || 'مدير النظام', role: 'admin', active: 1, credential_kind: 'password', credential_ready: 1, credential_version: 1, failed_attempts: 0, locked_until: 0, allow_daily_overrides: 1, created_at: now, updated_at: now });
+    admin = await sbInsert(env, 'users', { id: 'u-admin', username: env.ADMIN_USERNAME || 'admin', password_hash: hashed, name: env.ADMIN_NAME || 'مدير النظام', role: 'admin', active: 1, credential_kind: 'password', credential_ready: 1, credential_version: 1, failed_attempts: 0, locked_until: 0, allow_daily_overrides: 1 });
   } catch (e) { console.error('create admin error:', e.message); admin = await sbSelect(env, 'users', { where: 'role=eq.admin&deleted_at=is.null', single: true }); }
   try {
     const existing = await sbSelect(env, 'app_settings', { where: 'key=eq.instanceId', single: true });
@@ -326,7 +326,7 @@ async function handleListSupervisors(env, user) {
 async function handleCreateSupervisor(env, request, user) {
   requireAdmin(user); const b = await request.json();
   const hashed = await hashPassword(b.pin || '0000');
-  const row = await sbInsert(env, 'users', { id: `u-sup-${crypto.randomUUID().slice(0, 8)}`, username: b.username, password_hash: hashed, name: b.name, role: 'supervisor', active: b.active !== false ? 1 : 0, credential_kind: 'pin', credential_ready: 1, credential_version: 1, failed_attempts: 0, locked_until: 0, allow_daily_overrides: b.allowDailyOverrides ? 1 : 0, created_at: new Date().toISOString(), updated_at: new Date().toISOString() });
+  const row = await sbInsert(env, 'users', { id: `u-sup-${crypto.randomUUID().slice(0, 8)}`, username: b.username, password_hash: hashed, name: b.name, role: 'supervisor', active: b.active !== false ? 1 : 0, credential_kind: 'pin', credential_ready: 1, credential_version: 1, failed_attempts: 0, locked_until: 0, allow_daily_overrides: b.allowDailyOverrides ? 1 : 0 });
   return json({ id: row.id, name: row.name, username: row.username, active: Boolean(row.active), pinReady: true, allowDailyOverrides: Boolean(row.allow_daily_overrides) }, 201);
 }
 
