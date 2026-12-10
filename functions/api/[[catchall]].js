@@ -447,6 +447,27 @@ async function handleAudit(env, user) {
 
 async function handleAnomalies() { return json([]); }
 
+async function handleGetTrash(env, user) {
+  requireAdmin(user);
+  const [workers, sites, supervisors] = await Promise.all([
+    sbSelect(env, 'workers', { where: 'deleted_at=not.is.null' }).catch(() => []),
+    sbSelect(env, 'sites', { where: 'deleted_at=not.is.null' }).catch(() => []),
+    sbSelect(env, 'users', { where: 'deleted_at=not.is.null' }).catch(() => []),
+  ]);
+  return json({
+    workers: (Array.isArray(workers) ? workers : []).map(w => ({ ...mapWorker(w), deletedAt: w.deleted_at })),
+    sites: (Array.isArray(sites) ? sites : []).map(s => ({ ...mapSite(s), deletedAt: s.deleted_at })),
+    supervisors: (Array.isArray(supervisors) ? supervisors : []).map(u => ({ id: u.id, name: u.name, username: u.username, deletedAt: u.deleted_at })),
+  });
+}
+
+async function handleRestoreTrash(env, kind, id, user) {
+  requireAdmin(user);
+  const table = kind === 'workers' ? 'workers' : kind === 'sites' ? 'sites' : 'users';
+  await sbUpdate(env, table, `id=eq.${id}`, { deleted_at: null, active: 1 });
+  return json({ ok: true });
+}
+
 // ═══════════════════════════════════════════════════════════════
 //  MAIN ROUTER
 // ═══════════════════════════════════════════════════════════════
@@ -507,6 +528,13 @@ export async function onRequest(context) {
     if (path === '/supervisors') { if (method === 'GET') return handleListSupervisors(env, user); if (method === 'POST') return handleCreateSupervisor(env, request, user); }
     const supm = path.match(/^\/supervisors\/([^/]+)$/);
     if (supm) { if (method === 'PUT') return handleUpdateSupervisor(env, request, supm[1], user); if (method === 'DELETE') return handleDeleteSupervisor(env, supm[1], user); }
+    const supdel = path.match(/^\/supervisors\/([^/]+)\/delete$/);
+    if (supdel && method === 'POST') return handleDeleteSupervisor(env, supdel[1], user);
+
+    // Trash
+    if (path === '/trash' && method === 'GET') return handleGetTrash(env, user);
+    const trashRestore = path.match(/^\/trash\/(workers|sites|supervisors)\/([^/]+)\/restore$/);
+    if (trashRestore && method === 'POST') return handleRestoreTrash(env, trashRestore[1], trashRestore[2], user);
 
     // Payroll
     if (path === '/payroll/balances') return handlePayrollBalances(env, query, user);
