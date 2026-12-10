@@ -17,7 +17,7 @@ ROOT_FILES = (
     'compose.demo.yaml', 'compose.production.yaml', 'README.md', 'QUICKSTART-AR.md', 'DEPLOYMENT-AR.md', 'RELEASE-NOTES-AR.md', 'START-HERE.html',
     'start-demo.bat', 'start-demo.sh', 'start-demo.command', 'start-production.bat', 'start-production.sh', 'start-production.command', 'THIRD-PARTY-NOTICES.md'
 )
-DIRECTORIES = ('src', 'server', 'public', 'dist', 'tests', 'scripts', 'examples', 'deploy', 'third-party-licenses')
+DIRECTORIES = ('src', 'server', 'public', 'dist', 'functions', 'tests', 'scripts', 'examples', 'deploy', 'third-party-licenses')
 SKIP_DIRS = {'node_modules', '__pycache__', '.git', '.e2e', '.release-check', 'test-results', 'playwright-report', 'deliverables'}
 
 
