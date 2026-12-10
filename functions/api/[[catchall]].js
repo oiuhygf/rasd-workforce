@@ -481,6 +481,9 @@ export async function onRequest(context) {
     // ── Public ──
     if (path === '/health') return json({ ok: true });
     if (path === '/env-check') return json({ hasSupabaseUrl: !!env.SUPABASE_URL, hasSupabaseKey: !!env.SUPABASE_SERVICE_KEY, hasAdminPassword: !!env.ADMIN_PASSWORD, supabaseUrlPrefix: (env.SUPABASE_URL || '').slice(0, 30) });
+    if (path === '/test-hash') {
+      try { const h = await hashPassword('test123'); return json({ ok: true, hash: h.slice(0, 30) }); } catch (e) { return json({ ok: false, error: e.message }); }
+    }
     if (path === '/test-setup') {
       try { await ensureAdmin(env); const u = await sbSelect(env, 'users', { where: 'role=eq.admin', single: true }); return json({ ok: true, admin: u ? { id: u.id, username: u.username, name: u.name } : null }); } catch (e) { return json({ ok: false, error: e.message, stack: e.stack?.slice(0, 500) }); }
     }
