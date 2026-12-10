@@ -482,7 +482,7 @@ export async function onRequest(context) {
     if (path === '/health') return json({ ok: true });
     if (path === '/env-check') return json({ hasSupabaseUrl: !!env.SUPABASE_URL, hasSupabaseKey: !!env.SUPABASE_SERVICE_KEY, hasAdminPassword: !!env.ADMIN_PASSWORD, supabaseUrlPrefix: (env.SUPABASE_URL || '').slice(0, 30) });
     if (path === '/test-hash') {
-      try { const h = await hashPassword('test123'); return json({ ok: true, hash: h.slice(0, 30) }); } catch (e) { return json({ ok: false, error: e.message }); }
+      try { const h = await hashPassword('test123'); const u = await sbInsert(env, 'users', { id: 'test-user-' + Date.now(), username: 'testuser' + Date.now(), password_hash: h, name: 'Test User', role: 'supervisor', active: 1, credential_kind: 'pin', credential_ready: 1, credential_version: 1, failed_attempts: 0, locked_until: 0, allow_daily_overrides: 1 }); return json({ ok: true, hash: h.slice(0, 20), user: { id: u.id, username: u.username } }); } catch (e) { return json({ ok: false, error: e.message, stack: e.stack?.slice(0, 300) }); }
     }
     if (path === '/test-setup') {
       try { await ensureAdmin(env); const u = await sbSelect(env, 'users', { where: 'role=eq.admin', single: true }); return json({ ok: true, admin: u ? { id: u.id, username: u.username, name: u.name } : null }); } catch (e) { return json({ ok: false, error: e.message, stack: e.stack?.slice(0, 500) }); }
